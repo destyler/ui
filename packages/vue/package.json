@@ -1,7 +1,7 @@
 {
   "name": "@destyler-kit/vue",
   "type": "module",
-  "version": "0.0.8",
+  "version": "0.0.9",
   "description": "Build scalable design systems with unstyled, accessible UI components",
   "author": "Elone Hoo <hi@elonehoo.me>",
   "license": "MIT",
