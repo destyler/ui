@@ -1,7 +1,7 @@
 {
   "name": "@destyler-kit/svelte",
   "type": "module",
-  "version": "0.0.7",
+  "version": "0.0.8",
   "description": "Build scalable design systems with unstyled, accessible UI components for Svelte",
   "author": "Elone Hoo <hi@elonehoo.me>",
   "license": "MIT",
