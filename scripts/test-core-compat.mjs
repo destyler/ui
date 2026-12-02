@@ -33,7 +33,7 @@ function run(command, args, cwd) {
 const results = []
 for (const [framework, dependencies] of Object.entries(runtimes)) {
   const consumer = path.join(evidence, framework)
-  const name = `@destyler-ui/${framework}`
+  const name = `@destyler-kit/${framework}`
   let stage = 'prepare'
   try {
     // A fresh directory prevents an old lock/install from silently changing the test.

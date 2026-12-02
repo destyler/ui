@@ -1,4 +1,4 @@
-import { Dialog } from '@destyler-ui/solid/dialog'
+import { Dialog } from '@destyler-kit/solid/dialog'
 import { createSignal } from 'solid-js'
 import { Portal } from 'solid-js/web'
 

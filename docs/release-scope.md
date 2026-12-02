@@ -31,15 +31,15 @@ Nine workspace projects, including the root, are allowed:
 
 | Path | Name | Release status |
 | --- | --- | --- |
-| `.` | `@destyler-ui/monorepo` | Private |
-| `docs` | `@destyler-ui/docs` | Private |
-| `utils` | `@destyler-ui/private` | Private |
-| `tooling/eslint-react-compat` | `@destyler-ui/eslint-react-compat` | Private |
-| `tooling/eslint-solid` | `@destyler-ui/eslint-solid` | Private |
-| `packages/react` | `@destyler-ui/react` | Public |
-| `packages/solid` | `@destyler-ui/solid` | Public |
-| `packages/svelte` | `@destyler-ui/svelte` | Public |
-| `packages/vue` | `@destyler-ui/vue` | Public |
+| `.` | `@destyler-kit/monorepo` | Private |
+| `docs` | `@destyler-kit/docs` | Private |
+| `utils` | `@destyler-kit/private` | Private |
+| `tooling/eslint-react-compat` | `@destyler-kit/eslint-react-compat` | Private |
+| `tooling/eslint-solid` | `@destyler-kit/eslint-solid` | Private |
+| `packages/react` | `@destyler-kit/react` | Public |
+| `packages/solid` | `@destyler-kit/solid` | Public |
+| `packages/svelte` | `@destyler-kit/svelte` | Public |
+| `packages/vue` | `@destyler-kit/vue` | Public |
 
 Every private project must have JSON boolean `"private": true`. The string
 `"true"`, omission, and all other values are rejected. A public project may omit
@@ -113,7 +113,7 @@ receive the synchronized version only; core remains at 0.3.3.
 #### Published migration: Svelte Tree branch triggers
 
 The Svelte Tree branch-trigger migration was published in
-[v0.0.1-beta.20](https://github.com/destyler/ui/releases/tag/v0.0.1-beta.20).
+[v0.0.1-beta.20](https://github.com/destyler/kit/releases/tag/v0.0.1-beta.20).
 Link those migration notes when preparing the first stable release; this is
 not a newly introduced change in 0.0.1.
 
@@ -121,7 +121,7 @@ not a newly introduced change in 0.0.1.
   `Tree.BranchControl` owns keyboard navigation and the roving tab stop.
 - Public props and event `currentTarget` types describe `HTMLDivElement`.
   Consumers needing a different element must use explicit `asChild` composition.
-- Follow the [Tree branch triggers migration guide](https://github.com/destyler/ui/blob/main/packages/svelte/README.md#tree-branch-triggers).
+- Follow the [Tree branch triggers migration guide](https://github.com/destyler/kit/blob/main/packages/svelte/README.md#tree-branch-triggers).
   Check composed keyboard behavior and avoid extra tab stops or nested controls.
 
 ### Publish guard

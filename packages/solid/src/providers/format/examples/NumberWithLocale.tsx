@@ -1,5 +1,5 @@
-import { Format } from '@destyler-ui/solid/format'
-import { LocaleProvider } from '@destyler-ui/solid/locale'
+import { Format } from '@destyler-kit/solid/format'
+import { LocaleProvider } from '@destyler-kit/solid/locale'
 
 export function NumberWithLocale() {
   return (

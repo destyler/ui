@@ -1,4 +1,4 @@
-import { Slider } from '@destyler-ui/solid/slider'
+import { Slider } from '@destyler-kit/solid/slider'
 import { createSignal } from 'solid-js'
 
 export function Controlled() {

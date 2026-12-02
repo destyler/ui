@@ -16,7 +16,7 @@ import FrameworkContent from '../../../components/FrameworkContent.astro';
 <FrameworkContent fw="vue">
 ```vue
 <script setup lang="ts">
-import { Dynamic } from '@destyler-ui/vue'
+import { Dynamic } from '@destyler-kit/vue'
 </script>
 
 <template>
@@ -41,7 +41,7 @@ import { Dynamic } from '@destyler-ui/vue'
 
 <FrameworkContent fw="react">
 ```tsx
-import { Dynamic } from '@destyler-ui/react'
+import { Dynamic } from '@destyler-kit/react'
 
 export default function Basic() {
   return (
@@ -67,7 +67,7 @@ export default function Basic() {
 
 <FrameworkContent fw="solid">
 ```tsx
-import { Dynamic } from '@destyler-ui/solid'
+import { Dynamic } from '@destyler-kit/solid'
 import { Index } from 'solid-js'
 
 export default function Basic() {
@@ -105,7 +105,7 @@ export default function Basic() {
 <FrameworkContent fw="svelte">
 ```svelte
 <script lang="ts">
-  import { Dynamic } from '@destyler-ui/svelte'
+  import { Dynamic } from '@destyler-kit/svelte'
 
   let values = $state(['react', 'solid', 'vue'])
 </script>

@@ -1,4 +1,4 @@
-import { Highlight } from '@destyler-ui/solid/highlight'
+import { Highlight } from '@destyler-kit/solid/highlight'
 
 export function Basic() {
   return (

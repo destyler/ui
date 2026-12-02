@@ -1,4 +1,4 @@
-import { Collapsible, useCollapsible } from '@destyler-ui/solid/collapsible'
+import { Collapsible, useCollapsible } from '@destyler-kit/solid/collapsible'
 
 export function RootProvider() {
   const collapsible = useCollapsible()

@@ -1,4 +1,4 @@
-import { Timer, useTimer } from '@destyler-ui/solid/timer'
+import { Timer, useTimer } from '@destyler-kit/solid/timer'
 
 export function RootProvider() {
   const timer = useTimer({ targetMs: 60 * 60 * 1000 })

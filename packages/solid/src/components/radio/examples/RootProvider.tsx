@@ -1,4 +1,4 @@
-import { Radio, useRadio } from '@destyler-ui/solid/radio'
+import { Radio, useRadio } from '@destyler-kit/solid/radio'
 import { Index } from 'solid-js'
 
 export function RootProvider() {

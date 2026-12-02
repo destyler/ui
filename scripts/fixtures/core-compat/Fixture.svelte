@@ -1,5 +1,5 @@
 <script>
-  import { Dialog, Menu, Popover, Tabs } from '@destyler-ui/svelte'
+  import { Dialog, Menu, Popover, Tabs } from '@destyler-kit/svelte'
   const { options } = $props()
   const rootProps = $derived.by(() => {
     const props = { ...options }

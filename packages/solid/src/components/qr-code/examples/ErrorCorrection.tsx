@@ -1,4 +1,4 @@
-import { QrCode } from '@destyler-ui/solid/qr-code'
+import { QrCode } from '@destyler-kit/solid/qr-code'
 
 export function ErrorCorrection() {
   return (

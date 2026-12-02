@@ -1,4 +1,4 @@
-import { Breadcrumbs } from '@destyler-ui/solid/breadcrumbs'
+import { Breadcrumbs } from '@destyler-kit/solid/breadcrumbs'
 import { For, Show } from 'solid-js'
 
 const items = [

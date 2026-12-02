@@ -1,4 +1,4 @@
-import { QrCode, useQrCode } from '@destyler-ui/solid/qr-code'
+import { QrCode, useQrCode } from '@destyler-kit/solid/qr-code'
 
 export function RootProvider() {
   const qrCode = useQrCode({ defaultValue: 'http://ui-ui.com' })

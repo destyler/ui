@@ -16,7 +16,7 @@ import FrameworkContent from '../../../components/FrameworkContent.astro';
 <FrameworkContent fw="vue">
 ```vue
 <script setup lang="ts">
-import { Presence } from '@destyler-ui/vue'
+import { Presence } from '@destyler-kit/vue'
 </script>
 
 <template>
@@ -29,7 +29,7 @@ import { Presence } from '@destyler-ui/vue'
 
 <FrameworkContent fw="react">
 ```tsx
-import { Presence } from '@destyler-ui/react'
+import { Presence } from '@destyler-kit/react'
 
 export default function Basic() {
   return (
@@ -43,7 +43,7 @@ export default function Basic() {
 
 <FrameworkContent fw="solid">
 ```tsx
-import { Presence } from '@destyler-ui/solid'
+import { Presence } from '@destyler-kit/solid'
 import { createSignal } from 'solid-js'
 
 export default function Basic() {
@@ -64,13 +64,13 @@ export default function Basic() {
 <FrameworkContent fw="svelte">
 ```svelte
 <script module lang="ts">
-  import type { PresenceProps } from '@destyler-ui/svelte'
+  import type { PresenceProps } from '@destyler-kit/svelte'
 
   export interface BasicProps extends Omit<PresenceProps, 'children' | 'present'> {}
 </script>
 
 <script lang="ts">
-  import { Presence } from '@destyler-ui/svelte'
+  import { Presence } from '@destyler-kit/svelte'
 
   const props: BasicProps = $props()
   let present = $state(false)

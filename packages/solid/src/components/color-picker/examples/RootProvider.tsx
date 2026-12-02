@@ -1,4 +1,4 @@
-import { ColorPicker, parseColor, useColorPicker } from '@destyler-ui/solid/color-picker'
+import { ColorPicker, parseColor, useColorPicker } from '@destyler-kit/solid/color-picker'
 
 export function RootProvider() {
   const colorPicker = useColorPicker({ defaultValue: parseColor('#eb5e41') })

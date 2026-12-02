@@ -1,6 +1,6 @@
-import type { CheckboxRootProps, ToggleRootProps } from '@destyler-ui/svelte'
-import type { UseCheckboxGroupReturn } from '@destyler-ui/svelte/checkbox'
-import { useToggleContext } from '@destyler-ui/svelte/toggle'
+import type { CheckboxRootProps, ToggleRootProps } from '@destyler-kit/svelte'
+import type { UseCheckboxGroupReturn } from '@destyler-kit/svelte/checkbox'
+import { useToggleContext } from '@destyler-kit/svelte/toggle'
 
 export const toggleProps: ToggleRootProps = { defaultPressed: false, onPressedChange: value => value satisfies boolean }
 export const checkboxProps: CheckboxRootProps = { defaultChecked: true }

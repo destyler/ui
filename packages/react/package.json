@@ -1,18 +1,18 @@
 {
-  "name": "@destyler-ui/react",
+  "name": "@destyler-kit/react",
   "type": "module",
   "version": "0.0.7",
   "packageManager": "pnpm@10.28.0",
   "description": "Build scalable design systems with unstyled, accessible UI components.",
   "author": "Elone Hoo <hi@elonehoo.me>",
   "license": "MIT",
-  "homepage": "https://github.com/destyler/ui",
+  "homepage": "https://github.com/destyler/kit",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/destyler/ui.git",
+    "url": "git+https://github.com/destyler/kit.git",
     "directory": "packages/react"
   },
-  "bugs": "https://github.com/destyler/ui/issues",
+  "bugs": "https://github.com/destyler/kit/issues",
   "keywords": [
     "base",
     "destyler"

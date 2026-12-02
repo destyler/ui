@@ -1,4 +1,4 @@
-import { Tabs, useTabs } from '@destyler-ui/solid/tabs'
+import { Tabs, useTabs } from '@destyler-kit/solid/tabs'
 
 export function RootProvider() {
   const tabs = useTabs()

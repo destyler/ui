@@ -1,4 +1,4 @@
-import { Calendar } from '@destyler-ui/solid/calendar'
+import { Calendar } from '@destyler-kit/solid/calendar'
 import { createMemo, Index } from 'solid-js'
 import { Portal } from 'solid-js/web'
 

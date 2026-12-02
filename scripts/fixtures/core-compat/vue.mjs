@@ -1,4 +1,4 @@
-import { Dialog, Menu, Popover, Tabs } from '@destyler-ui/vue'
+import { Dialog, Menu, Popover, Tabs } from '@destyler-kit/vue'
 import { createApp, h } from 'vue'
 
 function rootProps(props) {

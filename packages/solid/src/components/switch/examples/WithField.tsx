@@ -1,5 +1,5 @@
-import { Field } from '@destyler-ui/solid/field'
-import { Switch } from '@destyler-ui/solid/switch'
+import { Field } from '@destyler-kit/solid/field'
+import { Switch } from '@destyler-kit/solid/switch'
 
 export function WithField(props: Field.RootProps) {
   return (

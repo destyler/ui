@@ -16,7 +16,7 @@ import FrameworkContent from '../../../components/FrameworkContent.astro';
 <FrameworkContent fw="vue">
 ```vue
 <script setup lang="ts">
-import { Timer } from '@destyler-ui/vue'
+import { Timer } from '@destyler-kit/vue'
 </script>
 
 <template>
@@ -35,7 +35,7 @@ import { Timer } from '@destyler-ui/vue'
 
 <FrameworkContent fw="react">
 ```tsx
-import { Timer } from '@destyler-ui/react'
+import { Timer } from '@destyler-kit/react'
 
 export default function Basic() {
   return (
@@ -55,7 +55,7 @@ export default function Basic() {
 
 <FrameworkContent fw="solid">
 ```tsx
-import { Timer } from '@destyler-ui/solid'
+import { Timer } from '@destyler-kit/solid'
 
 export default function Basic() {
   return (
@@ -76,7 +76,7 @@ export default function Basic() {
 <FrameworkContent fw="svelte">
 ```svelte
 <script lang="ts">
-  import { Timer } from '@destyler-ui/svelte'
+  import { Timer } from '@destyler-kit/svelte'
 </script>
 
 <Timer.Root countdown autoStart startMs={60000}>

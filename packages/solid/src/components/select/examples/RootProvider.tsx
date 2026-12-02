@@ -1,4 +1,4 @@
-import { createListCollection, Select, useSelect } from '@destyler-ui/solid/select'
+import { createListCollection, Select, useSelect } from '@destyler-kit/solid/select'
 import { Index } from 'solid-js'
 import { Portal } from 'solid-js/web'
 

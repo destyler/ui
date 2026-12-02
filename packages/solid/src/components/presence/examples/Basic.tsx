@@ -1,4 +1,4 @@
-import { Presence } from '@destyler-ui/solid/presence'
+import { Presence } from '@destyler-kit/solid/presence'
 import { createSignal } from 'solid-js'
 
 export function Basic() {

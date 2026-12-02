@@ -1,5 +1,5 @@
-import { Dynamic } from '@destyler-ui/solid/dynamic'
-import { Field } from '@destyler-ui/solid/field'
+import { Dynamic } from '@destyler-kit/solid/dynamic'
+import { Field } from '@destyler-kit/solid/field'
 import { Index } from 'solid-js'
 
 export function WithField(props: Field.RootProps) {

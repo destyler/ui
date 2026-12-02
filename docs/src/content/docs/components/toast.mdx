@@ -16,7 +16,7 @@ import FrameworkContent from '../../../components/FrameworkContent.astro';
 <FrameworkContent fw="vue">
 ```vue
 <script setup lang="ts">
-import { Toast, Toaster, createToaster } from '@destyler-ui/vue'
+import { Toast, Toaster, createToaster } from '@destyler-kit/vue'
 
 const toaster = createToaster({ placement: 'bottom-end' })
 </script>
@@ -40,7 +40,7 @@ const toaster = createToaster({ placement: 'bottom-end' })
 <FrameworkContent fw="react">
 ```tsx
 import { useMemo } from 'react'
-import { Toast, Toaster, createToaster } from '@destyler-ui/react'
+import { Toast, Toaster, createToaster } from '@destyler-kit/react'
 
 export default function Basic() {
   const toaster = useMemo(() => createToaster({ placement: 'bottom-end' }), [])
@@ -68,7 +68,7 @@ export default function Basic() {
 
 <FrameworkContent fw="solid">
 ```tsx
-import { Toast, Toaster, createToaster } from '@destyler-ui/solid'
+import { Toast, Toaster, createToaster } from '@destyler-kit/solid'
 
 export default function Basic() {
   const toaster = createToaster({ placement: 'bottom-end' })
@@ -97,7 +97,7 @@ export default function Basic() {
 <FrameworkContent fw="svelte">
 ```svelte
 <script lang="ts">
-  import { Toast, Toaster, createToaster } from '@destyler-ui/svelte'
+  import { Toast, Toaster, createToaster } from '@destyler-kit/svelte'
 
   const toaster = createToaster({
     placement: 'bottom-end',

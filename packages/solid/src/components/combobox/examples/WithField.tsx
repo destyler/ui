@@ -1,5 +1,5 @@
-import { Combobox, createListCollection } from '@destyler-ui/solid/combobox'
-import { Field } from '@destyler-ui/solid/field'
+import { Combobox, createListCollection } from '@destyler-kit/solid/combobox'
+import { Field } from '@destyler-kit/solid/field'
 import { For } from 'solid-js'
 
 export function WithField(props: Field.RootProps) {

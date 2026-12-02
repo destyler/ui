@@ -1,4 +1,4 @@
-import { Pagination, usePagination } from '@destyler-ui/solid/pagination'
+import { Pagination, usePagination } from '@destyler-kit/solid/pagination'
 import { For } from 'solid-js'
 
 export function RootProvider() {

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Collapsible, Toggle } from '@destyler-ui/svelte'
+  import { Collapsible, Toggle } from '@destyler-kit/svelte'
   const { changes }: { changes: { pressed: boolean[], open: boolean[] } } = $props()
 </script>
 <main>

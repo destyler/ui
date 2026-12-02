@@ -1,4 +1,4 @@
-import { Menu } from '@destyler-ui/solid/menu'
+import { Menu } from '@destyler-kit/solid/menu'
 import { createSignal } from 'solid-js'
 
 export function Checkbox() {

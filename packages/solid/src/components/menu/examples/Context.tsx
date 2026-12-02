@@ -1,4 +1,4 @@
-import { Menu } from '@destyler-ui/solid/menu'
+import { Menu } from '@destyler-kit/solid/menu'
 
 export function Context() {
   return (

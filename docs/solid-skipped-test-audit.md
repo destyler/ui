@@ -1,6 +1,6 @@
 # Solid skipped-test audit
 
-Issue: [#156](https://github.com/destyler/ui/issues/156). Baseline: `879f2b4`.
+Issue: [#156](https://github.com/destyler/kit/issues/156). Baseline: `879f2b4`.
 
 The eight skipped declarations were test debt, not eight demonstrated runtime defects.
 Parameterized declarations expand to multiple cases. This change does not alter runtime code.

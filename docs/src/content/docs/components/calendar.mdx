@@ -16,7 +16,7 @@ import FrameworkContent from '../../../components/FrameworkContent.astro';
 <FrameworkContent fw="vue">
 ```vue
 <script setup lang="ts">
-import { Calendar } from '@destyler-ui/vue'
+import { Calendar } from '@destyler-kit/vue'
 </script>
 
 <template>
@@ -58,7 +58,7 @@ import { Calendar } from '@destyler-ui/vue'
 
 <FrameworkContent fw="react">
 ```tsx
-import { Calendar } from '@destyler-ui/react'
+import { Calendar } from '@destyler-kit/react'
 
 export default function Basic() {
   return (
@@ -101,7 +101,7 @@ export default function Basic() {
 
 <FrameworkContent fw="solid">
 ```tsx
-import { Calendar } from '@destyler-ui/solid'
+import { Calendar } from '@destyler-kit/solid'
 import { Index } from 'solid-js'
 
 export default function Basic() {
@@ -161,13 +161,13 @@ export default function Basic() {
 <FrameworkContent fw="svelte">
 ```svelte
 <script module lang="ts">
-  import type { UsePresenceProps } from '@destyler-ui/svelte/presence'
+  import type { UsePresenceProps } from '@destyler-kit/svelte/presence'
 
   export interface BasicProps extends UsePresenceProps {}
 </script>
 
 <script lang="ts">
-  import { Calendar } from '@destyler-ui/svelte'
+  import { Calendar } from '@destyler-kit/svelte'
 
   let { ...props }: BasicProps = $props()
 </script>

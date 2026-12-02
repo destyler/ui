@@ -1,4 +1,4 @@
-import { Collapse, useCollapse } from '@destyler-ui/solid/collapse'
+import { Collapse, useCollapse } from '@destyler-kit/solid/collapse'
 import { ChevronDownIcon } from 'lucide-solid'
 import { Index } from 'solid-js'
 

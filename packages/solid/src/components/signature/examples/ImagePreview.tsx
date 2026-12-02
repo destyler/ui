@@ -1,4 +1,4 @@
-import { Signature } from '@destyler-ui/solid/signature'
+import { Signature } from '@destyler-kit/solid/signature'
 import { createSignal, Show } from 'solid-js'
 
 export function ImagePreview() {

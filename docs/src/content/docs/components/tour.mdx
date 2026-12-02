@@ -16,7 +16,7 @@ import FrameworkContent from '../../../components/FrameworkContent.astro';
 <FrameworkContent fw="vue">
 ```vue
 <script setup lang="ts">
-import { Tour } from '@destyler-ui/vue'
+import { Tour } from '@destyler-kit/vue'
 </script>
 
 <template>
@@ -45,7 +45,7 @@ import { Tour } from '@destyler-ui/vue'
 
 <FrameworkContent fw="react">
 ```tsx
-import { Tour } from '@destyler-ui/react'
+import { Tour } from '@destyler-kit/react'
 
 export default function Basic() {
   return (
@@ -75,8 +75,8 @@ export default function Basic() {
 
 <FrameworkContent fw="solid">
 ```tsx
-import type { TourStepDetails } from '@destyler-ui/solid'
-import { Tour, useTour } from '@destyler-ui/solid'
+import type { TourStepDetails } from '@destyler-kit/solid'
+import { Tour, useTour } from '@destyler-kit/solid'
 import { For } from 'solid-js'
 
 const steps: TourStepDetails[] = [
@@ -129,8 +129,8 @@ export default function Basic() {
 ```svelte
 <script lang="ts">
   import { onMount } from 'svelte'
-  import type { TourStepDetails } from '@destyler-ui/svelte'
-  import { Tour, useTour } from '@destyler-ui/svelte'
+  import type { TourStepDetails } from '@destyler-kit/svelte'
+  import { Tour, useTour } from '@destyler-kit/svelte'
 
   let target: HTMLButtonElement
   const steps: TourStepDetails[] = [

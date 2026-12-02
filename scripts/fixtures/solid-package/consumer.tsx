@@ -1,4 +1,4 @@
-import { Checkbox, Toggle, useToggleContext } from '@destyler-ui/solid'
+import { Checkbox, Toggle, useToggleContext } from '@destyler-kit/solid'
 
 export { Fixture } from './Fixture.js'
 const toggleProps: Toggle.RootProps = { defaultPressed: false, onPressedChange: value => value satisfies boolean }

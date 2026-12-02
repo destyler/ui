@@ -1,4 +1,4 @@
-import { ToggleGroup } from '@destyler-ui/solid/toggle-group'
+import { ToggleGroup } from '@destyler-kit/solid/toggle-group'
 
 export function Multiple() {
   return (

@@ -1,4 +1,4 @@
-import { Dialog, Menu, Popover, Tabs } from '@destyler-ui/react'
+import { Dialog, Menu, Popover, Tabs } from '@destyler-kit/react'
 import { createElement as h } from 'react'
 import { createRoot } from 'react-dom/client'
 

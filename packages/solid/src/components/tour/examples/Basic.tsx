@@ -1,4 +1,4 @@
-import { Frame } from '@destyler-ui/solid/frame'
+import { Frame } from '@destyler-kit/solid/frame'
 import { DemoTour } from './tour'
 
 export function Basic() {

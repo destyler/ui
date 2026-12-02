@@ -1,4 +1,4 @@
-import { Toggle } from '@destyler-ui/solid/toggle'
+import { Toggle } from '@destyler-kit/solid/toggle'
 import { createSignal } from 'solid-js'
 
 export function Controlled() {

@@ -1,5 +1,5 @@
 {
-  "name": "@destyler-ui/private",
+  "name": "@destyler-kit/private",
   "private": true,
   "exports": {
     ".": {

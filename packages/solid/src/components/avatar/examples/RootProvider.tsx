@@ -1,4 +1,4 @@
-import { Avatar, useAvatar } from '@destyler-ui/solid/avatar'
+import { Avatar, useAvatar } from '@destyler-kit/solid/avatar'
 
 export function RootProvider() {
   const avatar = useAvatar()

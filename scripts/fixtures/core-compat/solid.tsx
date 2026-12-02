@@ -1,4 +1,4 @@
-import { Dialog, Menu, Popover, Tabs } from '@destyler-ui/solid'
+import { Dialog, Menu, Popover, Tabs } from '@destyler-kit/solid'
 import { render } from 'solid-js/web'
 
 function tree(props) {

@@ -1,4 +1,4 @@
-import { Tour, useTour } from '@destyler-ui/solid/tour'
+import { Tour, useTour } from '@destyler-kit/solid/tour'
 import { XIcon } from 'lucide-solid'
 import { For, onMount } from 'solid-js'
 import { steps } from './steps'

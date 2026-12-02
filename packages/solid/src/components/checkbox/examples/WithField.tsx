@@ -1,5 +1,5 @@
-import { Checkbox } from '@destyler-ui/solid/checkbox'
-import { Field } from '@destyler-ui/solid/field'
+import { Checkbox } from '@destyler-kit/solid/checkbox'
+import { Field } from '@destyler-kit/solid/field'
 import { CheckIcon, MinusIcon } from 'lucide-solid'
 
 export function WithField(props: Field.RootProps) {

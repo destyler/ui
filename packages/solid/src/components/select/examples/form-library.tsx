@@ -1,4 +1,4 @@
-import { createListCollection, Select } from '@destyler-ui/solid'
+import { createListCollection, Select } from '@destyler-kit/solid'
 import { createForm, getValue, setValue } from '@modular-forms/solid'
 import { createMemo, Index } from 'solid-js'
 import { Portal } from 'solid-js/web'

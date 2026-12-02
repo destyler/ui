@@ -1,4 +1,4 @@
-import { Checkbox } from '@destyler-ui/solid/checkbox'
+import { Checkbox } from '@destyler-kit/solid/checkbox'
 import { CheckIcon } from 'lucide-solid'
 
 export function Basic() {

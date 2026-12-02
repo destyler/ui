@@ -1,4 +1,4 @@
-import { ColorPicker, parseColor } from '@destyler-ui/solid/color-picker'
+import { ColorPicker, parseColor } from '@destyler-kit/solid/color-picker'
 import { createSignal } from 'solid-js'
 
 export function Controlled() {

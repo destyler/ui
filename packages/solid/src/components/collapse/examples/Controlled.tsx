@@ -1,4 +1,4 @@
-import { Collapse } from '@destyler-ui/solid/collapse'
+import { Collapse } from '@destyler-kit/solid/collapse'
 import { createSignal, Index } from 'solid-js'
 
 export function Controlled() {

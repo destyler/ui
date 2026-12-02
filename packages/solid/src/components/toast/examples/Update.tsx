@@ -1,4 +1,4 @@
-import { createToaster, Toast, Toaster } from '@destyler-ui/solid/toast'
+import { createToaster, Toast, Toaster } from '@destyler-kit/solid/toast'
 import { createSignal } from 'solid-js'
 
 export function Update() {

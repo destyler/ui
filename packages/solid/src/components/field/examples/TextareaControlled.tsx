@@ -1,4 +1,4 @@
-import { Field } from '@destyler-ui/solid/field'
+import { Field } from '@destyler-kit/solid/field'
 import { createSignal } from 'solid-js'
 
 export interface TextareaControlledProps extends Field.RootProps {}

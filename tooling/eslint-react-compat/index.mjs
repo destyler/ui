@@ -99,7 +99,7 @@ function isReact19(context) {
 }
 
 export default {
-  meta: { name: '@destyler-ui/eslint-react-compat', version: '0.0.0' },
+  meta: { name: '@destyler-kit/eslint-react-compat', version: '0.0.0' },
   rules: {
     'jsx-no-duplicate-props': rule('This JSX property is assigned multiple times.', context => ({
       JSXOpeningElement(node) {

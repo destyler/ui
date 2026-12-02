@@ -1,4 +1,4 @@
-import { AspectRatio } from '@destyler-ui/solid/aspect-ratio'
+import { AspectRatio } from '@destyler-kit/solid/aspect-ratio'
 
 export function Square() {
   return (

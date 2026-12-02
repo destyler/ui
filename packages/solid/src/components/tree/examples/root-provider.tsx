@@ -1,4 +1,4 @@
-import { createTreeCollection, Tree, useTree } from '@destyler-ui/solid/tree'
+import { createTreeCollection, Tree, useTree } from '@destyler-kit/solid/tree'
 import { CheckSquareIcon, ChevronRightIcon, FileIcon, FolderIcon } from 'lucide-solid'
 import { For, Show } from 'solid-js'
 

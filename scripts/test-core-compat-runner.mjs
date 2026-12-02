@@ -61,14 +61,14 @@ test('creates and canonicalizes an empty evidence directory', async (t) => {
 test('reports a missing or non-file tarball before npm installation', async (t) => {
   const root = await fixture(t)
   await assert.rejects(requireTarball(root, 'vue', '1.0.0'), /Missing packed UI tarball/)
-  const filename = path.join(root, 'destyler-ui-vue-1.0.0.tgz')
+  const filename = path.join(root, 'destyler-kit-vue-1.0.0.tgz')
   await mkdir(filename)
   await assert.rejects(requireTarball(root, 'vue', '1.0.0'), /tarball file/)
 })
 
 test('accepts the exact tarball filename', async (t) => {
   const root = await fixture(t)
-  const filename = path.join(root, 'destyler-ui-vue-1.0.0.tgz')
+  const filename = path.join(root, 'destyler-kit-vue-1.0.0.tgz')
   await writeFile(filename, 'fixture')
   assert.equal(await requireTarball(root, 'vue', '1.0.0'), filename)
 })
@@ -121,8 +121,8 @@ test('requires an explicit workspace Node policy before installation', () => {
 
 test('retains artifact integrity independently of a temporary tarball path', () => {
   const artifact = { resolved: 'file:/removed/package.tgz', integrity: 'sha512-Zml4dHVyZQ==', version: '0.0.1-beta.17' }
-  const lock = { packages: { 'node_modules/@destyler-ui/vue': artifact } }
-  assert.deepEqual(getArtifactIdentity(lock, '@destyler-ui/vue'), { resolved: artifact.resolved, integrity: artifact.integrity })
-  assert.throws(() => getArtifactIdentity({ packages: {} }, '@destyler-ui/vue'), /integrity recorded/)
-  assert.throws(() => getArtifactIdentity({ packages: { 'node_modules/@destyler-ui/vue': { integrity: artifact.integrity } } }, '@destyler-ui/vue'), /resolved artifact/)
+  const lock = { packages: { 'node_modules/@destyler-kit/vue': artifact } }
+  assert.deepEqual(getArtifactIdentity(lock, '@destyler-kit/vue'), { resolved: artifact.resolved, integrity: artifact.integrity })
+  assert.throws(() => getArtifactIdentity({ packages: {} }, '@destyler-kit/vue'), /integrity recorded/)
+  assert.throws(() => getArtifactIdentity({ packages: { 'node_modules/@destyler-kit/vue': { integrity: artifact.integrity } } }, '@destyler-kit/vue'), /resolved artifact/)
 })

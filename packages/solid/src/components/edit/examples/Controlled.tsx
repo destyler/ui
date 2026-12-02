@@ -1,4 +1,4 @@
-import { Edit } from '@destyler-ui/solid/edit'
+import { Edit } from '@destyler-kit/solid/edit'
 import { createSignal, mergeProps, Show } from 'solid-js'
 
 interface ControlledProps {

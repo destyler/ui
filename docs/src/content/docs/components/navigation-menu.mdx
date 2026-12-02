@@ -16,7 +16,7 @@ import FrameworkContent from '../../../components/FrameworkContent.astro';
 <FrameworkContent fw="vue">
 ```vue
 <script setup lang="ts">
-import { NavigationMenu } from '@destyler-ui/vue'
+import { NavigationMenu } from '@destyler-kit/vue'
 </script>
 
 <template>
@@ -40,7 +40,7 @@ import { NavigationMenu } from '@destyler-ui/vue'
 
 <FrameworkContent fw="react">
 ```tsx
-import { NavigationMenu } from '@destyler-ui/react'
+import { NavigationMenu } from '@destyler-kit/react'
 
 export default function Basic() {
   return (
@@ -65,7 +65,7 @@ export default function Basic() {
 
 <FrameworkContent fw="solid">
 ```tsx
-import { NavigationMenu } from '@destyler-ui/solid'
+import { NavigationMenu } from '@destyler-kit/solid'
 
 export default function Basic() {
   return (
@@ -91,8 +91,8 @@ export default function Basic() {
 <FrameworkContent fw="svelte">
 ```svelte
 <script lang="ts">
-  import type { NavigationMenuRootProps } from '@destyler-ui/svelte'
-  import { NavigationMenu } from '@destyler-ui/svelte'
+  import type { NavigationMenuRootProps } from '@destyler-kit/svelte'
+  import { NavigationMenu } from '@destyler-kit/svelte'
   let { ...props }: NavigationMenuRootProps = $props()
 </script>
 
@@ -117,7 +117,7 @@ export default function Basic() {
   <NavigationMenu.ViewportPositioner><NavigationMenu.Viewport>
     <NavigationMenu.Content value="getting-started">
       <ul>
-        <li><NavigationMenu.Link value="intro" href="#"><div>Introduction</div><p>Re-usable components built using Destyler UI and Tailwind CSS.</p></NavigationMenu.Link></li>
+        <li><NavigationMenu.Link value="intro" href="#"><div>Introduction</div><p>Re-usable components built using Destyler Kit and Tailwind CSS.</p></NavigationMenu.Link></li>
         <li><NavigationMenu.Link value="install" href="#"><div>Installation</div><p>How to install dependencies and structure your app.</p></NavigationMenu.Link></li>
         <li><NavigationMenu.Link value="typography" href="#"><div>Typography</div><p>Styles for headings, paragraphs, lists...etc</p></NavigationMenu.Link></li>
       </ul>

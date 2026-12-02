@@ -1,4 +1,4 @@
-import { Menu, useMenu } from '@destyler-ui/solid/menu'
+import { Menu, useMenu } from '@destyler-kit/solid/menu'
 
 export function RootProvider() {
   const menu = useMenu()

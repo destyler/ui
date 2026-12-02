@@ -1,4 +1,4 @@
-import { Dynamic, useDynamic } from '@destyler-ui/solid/dynamic'
+import { Dynamic, useDynamic } from '@destyler-kit/solid/dynamic'
 import { Index } from 'solid-js'
 
 export function RootProvider() {

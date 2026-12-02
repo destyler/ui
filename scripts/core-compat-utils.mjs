@@ -17,7 +17,7 @@ export async function assertInstalledArtifact(installed, consumer) {
 }
 
 export async function requireTarball(source, framework, version) {
-  const filename = path.resolve(source, `destyler-ui-${framework}-${version}.tgz`)
+  const filename = path.resolve(source, `destyler-kit-${framework}-${version}.tgz`)
   const info = await stat(filename).catch((error) => {
     if (error.code === 'ENOENT')
       throw new Error(`Missing packed UI tarball: ${filename}. Build and pack the matching checkout first.`)

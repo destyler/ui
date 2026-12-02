@@ -1,5 +1,5 @@
-import { Edit } from '@destyler-ui/solid/edit'
-import { Field } from '@destyler-ui/solid/field'
+import { Edit } from '@destyler-kit/solid/edit'
+import { Field } from '@destyler-kit/solid/field'
 
 export function WithField(props: Field.RootProps) {
   return (

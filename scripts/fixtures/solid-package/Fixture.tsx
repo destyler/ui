@@ -1,4 +1,4 @@
-import { Collapsible, Toggle, useToggleContext } from '@destyler-ui/solid'
+import { Collapsible, Toggle, useToggleContext } from '@destyler-kit/solid'
 
 function State() {
   const toggle = useToggleContext()

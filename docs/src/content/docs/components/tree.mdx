@@ -16,7 +16,7 @@ import FrameworkContent from '../../../components/FrameworkContent.astro';
 <FrameworkContent fw="vue">
 ```vue
 <script setup lang="ts">
-import { Tree } from '@destyler-ui/vue'
+import { Tree } from '@destyler-kit/vue'
 </script>
 
 <template>
@@ -48,7 +48,7 @@ import { Tree } from '@destyler-ui/vue'
 
 <FrameworkContent fw="react">
 ```tsx
-import { Tree } from '@destyler-ui/react'
+import { Tree } from '@destyler-kit/react'
 
 export default function Basic() {
   return (
@@ -81,7 +81,7 @@ export default function Basic() {
 
 <FrameworkContent fw="solid">
 ```tsx
-import { createTreeCollection, Tree } from '@destyler-ui/solid'
+import { createTreeCollection, Tree } from '@destyler-kit/solid'
 import { For, Show } from 'solid-js'
 
 interface Node {
@@ -156,7 +156,7 @@ function TreeNode(props: Tree.NodeProviderProps<Node>) {
 <FrameworkContent fw="svelte">
 ```svelte
 <script lang="ts">
-  import { Tree, createTreeCollection } from '@destyler-ui/svelte'
+  import { Tree, createTreeCollection } from '@destyler-kit/svelte'
 
   interface Node {
     id: string

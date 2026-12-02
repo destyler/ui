@@ -1,5 +1,5 @@
 import antfu, { astro, GLOB_SRC, svelte, vue } from '@antfu/eslint-config'
-import solidConfig from '@destyler-ui/eslint-solid'
+import solidConfig from '@destyler-kit/eslint-solid'
 import reactConfig from './tooling/react-config.mjs'
 
 // Stage 2 pilot: activate Vue rules for the reviewed Frame provider only.

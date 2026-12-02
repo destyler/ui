@@ -1,4 +1,4 @@
-import { Separator } from '@destyler-ui/solid/separator'
+import { Separator } from '@destyler-kit/solid/separator'
 
 export function Vertical() {
   return (

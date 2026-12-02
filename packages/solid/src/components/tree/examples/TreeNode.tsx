@@ -1,4 +1,4 @@
-import { Tree } from '@destyler-ui/solid/tree'
+import { Tree } from '@destyler-kit/solid/tree'
 import { For, Show } from 'solid-js'
 
 interface Node {

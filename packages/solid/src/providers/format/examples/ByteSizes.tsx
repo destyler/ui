@@ -1,4 +1,4 @@
-import { Format } from '@destyler-ui/solid/format'
+import { Format } from '@destyler-kit/solid/format'
 import { For } from 'solid-js'
 
 export function ByteSizes() {

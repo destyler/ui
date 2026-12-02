@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { Presence, Toggle } from '@destyler-ui/react'
+import { Presence, Toggle } from '@destyler-kit/react'
 import { createElement, createRef, StrictMode, version } from 'react'
 import { flushSync } from 'react-dom'
 import { createRoot } from 'react-dom/client'

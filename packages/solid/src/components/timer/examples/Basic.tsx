@@ -1,4 +1,4 @@
-import { Timer } from '@destyler-ui/solid/timer'
+import { Timer } from '@destyler-kit/solid/timer'
 
 export function Basic() {
   return (

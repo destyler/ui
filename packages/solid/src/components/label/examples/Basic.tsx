@@ -1,4 +1,4 @@
-import { Label } from '@destyler-ui/solid/label'
+import { Label } from '@destyler-kit/solid/label'
 
 export function Basic() {
   return (

@@ -1,4 +1,4 @@
-import { Label, useLabel } from '@destyler-ui/solid/label'
+import { Label, useLabel } from '@destyler-kit/solid/label'
 
 export function RootProvider() {
   const label = useLabel()

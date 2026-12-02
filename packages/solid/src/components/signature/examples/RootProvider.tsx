@@ -1,4 +1,4 @@
-import { Signature, useSignature } from '@destyler-ui/solid/signature'
+import { Signature, useSignature } from '@destyler-kit/solid/signature'
 
 export function RootProvider() {
   const signature = useSignature()

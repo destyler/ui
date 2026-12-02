@@ -62,7 +62,7 @@ function assertReactCompilerOutput(javascript) {
 }
 
 function pnpm(args) {
-  const filteredArgs = ['--filter', '@destyler-ui/react', ...args]
+  const filteredArgs = ['--filter', '@destyler-kit/react', ...args]
   if (pnpmPath)
     run(process.execPath, [pnpmPath, ...filteredArgs], root)
   else
@@ -85,7 +85,7 @@ try {
       private: true,
       type: 'module',
       dependencies: {
-        '@destyler-ui/react': `file:${path.join(temporaryDir, tarballs[0])}`,
+        '@destyler-kit/react': `file:${path.join(temporaryDir, tarballs[0])}`,
         '@types/react': consumer.types,
         '@types/react-dom': consumer.domTypes,
         'happy-dom': '21.0.1',
@@ -99,7 +99,7 @@ try {
     // This directory is outside the workspace: no workspace links, source
     // aliases, compiler transforms, or hoisted React versions can help it pass.
     run(npm, ['install', '--engine-strict', '--ignore-scripts', '--no-audit', '--no-fund', '--package-lock=false'], consumerDir)
-    const installedDir = path.join(consumerDir, 'node_modules/@destyler-ui/react')
+    const installedDir = path.join(consumerDir, 'node_modules/@destyler-kit/react')
     const manifest = JSON.parse(await readFile(path.join(installedDir, 'package.json'), 'utf8'))
     assert.equal(manifest.engines?.node, '>=22.22.3', 'The published package must declare the supported Node.js floor')
     for (const field of ['main', 'module', 'types']) {

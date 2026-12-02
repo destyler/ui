@@ -16,7 +16,7 @@ import FrameworkContent from '../../../components/FrameworkContent.astro';
 <FrameworkContent fw="vue">
 ```vue
 <script setup lang="ts">
-import { Combobox } from '@destyler-ui/vue'
+import { Combobox } from '@destyler-kit/vue'
 </script>
 
 <template>
@@ -45,7 +45,7 @@ import { Combobox } from '@destyler-ui/vue'
 
 <FrameworkContent fw="react">
 ```tsx
-import { Combobox } from '@destyler-ui/react'
+import { Combobox } from '@destyler-kit/react'
 
 export default function Basic() {
   return (
@@ -75,7 +75,7 @@ export default function Basic() {
 
 <FrameworkContent fw="solid">
 ```tsx
-import { Combobox, createListCollection } from '@destyler-ui/solid'
+import { Combobox, createListCollection } from '@destyler-kit/solid'
 
 const collection = createListCollection({ items: ['React', 'Solid', 'Vue'] })
 
@@ -108,7 +108,7 @@ export default function Basic() {
 <FrameworkContent fw="svelte">
 ```svelte
 <script module lang="ts">
-  import type { ComboboxOpenChangeDetails, ComboboxValueChangeDetails } from '@destyler-ui/svelte'
+  import type { ComboboxOpenChangeDetails, ComboboxValueChangeDetails } from '@destyler-kit/svelte'
 
   export interface BasicProps {
     disabled?: boolean
@@ -122,7 +122,7 @@ export default function Basic() {
 </script>
 
 <script lang="ts">
-  import { Combobox, createListCollection } from '@destyler-ui/svelte'
+  import { Combobox, createListCollection } from '@destyler-kit/svelte'
 
   const collection = createListCollection({
     items: [

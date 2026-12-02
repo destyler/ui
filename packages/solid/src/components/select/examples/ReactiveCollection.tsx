@@ -1,4 +1,4 @@
-import { createListCollection, Select } from '@destyler-ui/solid/select'
+import { createListCollection, Select } from '@destyler-kit/solid/select'
 import { CheckIcon, ChevronsUpDownIcon } from 'lucide-solid'
 import { createMemo, createSignal, Index } from 'solid-js'
 

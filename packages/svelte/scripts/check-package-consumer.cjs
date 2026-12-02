@@ -9,7 +9,7 @@ const { pathToFileURL } = require('node:url')
 const packageRoot = path.resolve(__dirname, '..')
 const packageJson = require(path.join(packageRoot, 'package.json'))
 const fixtureRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'destyler-svelte-consumer-'))
-const packageLink = path.join(fixtureRoot, 'node_modules/@destyler-ui/svelte')
+const packageLink = path.join(fixtureRoot, 'node_modules/@destyler-kit/svelte')
 
 function run(command, args) {
   const result = spawnSync(command, args, { cwd: fixtureRoot, encoding: 'utf8' })
@@ -43,12 +43,12 @@ try {
   fs.symlinkSync(packageRoot, packageLink, process.platform === 'win32' ? 'junction' : 'dir')
   fs.writeFileSync(path.join(fixtureRoot, 'package.json'), JSON.stringify({ type: 'module' }))
   fs.writeFileSync(path.join(fixtureRoot, 'consumer.ts'), `
-import { createAnatomy } from '@destyler-ui/svelte/anatomy'
+import { createAnatomy } from '@destyler-kit/svelte/anatomy'
 
 export const anatomy = createAnatomy('consumer')
 `)
   fs.writeFileSync(path.join(fixtureRoot, 'component-consumer.ts'), `
-import type { PaginationRootProps } from '@destyler-ui/svelte/pagination'
+import type { PaginationRootProps } from '@destyler-kit/svelte/pagination'
 
 export type ConsumerProps = PaginationRootProps
 `)
@@ -77,7 +77,7 @@ export type ConsumerProps = PaginationRootProps
   }))
 
   const importAnatomy = `
-    const anatomy = await import('@destyler-ui/svelte/anatomy')
+    const anatomy = await import('@destyler-kit/svelte/anatomy')
     if (typeof anatomy.createAnatomy !== 'function')
       throw new Error('The anatomy subpath did not expose createAnatomy')
   `

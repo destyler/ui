@@ -1,4 +1,4 @@
-import { Collapsible, Edit, Toggle, useToggleContext } from '@destyler-ui/vue'
+import { Collapsible, Edit, Toggle, useToggleContext } from '@destyler-kit/vue'
 import { defineComponent, h } from 'vue'
 
 const State = defineComponent({ setup() {

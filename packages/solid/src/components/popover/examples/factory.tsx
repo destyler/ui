@@ -1,4 +1,4 @@
-import { ui } from '@destyler-ui/solid/factory'
+import { ui } from '@destyler-kit/solid/factory'
 
 export function UIFactory() {
   return (

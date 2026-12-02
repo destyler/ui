@@ -1,6 +1,6 @@
 # React packed-consumer regression check
 
-Run `pnpm --filter @destyler-ui/react check:package` from the repository root.
+Run `pnpm --filter @destyler-kit/react check:package` from the repository root.
 The command deletes the generated React `dist` directory, builds and packs the
 package, then installs that tarball into temporary consumers outside the pnpm
 workspace. These consumers never resolve the library through source aliases.

@@ -16,7 +16,7 @@ import FrameworkContent from '../../../components/FrameworkContent.astro';
 <FrameworkContent fw="vue">
 ```vue
 <script setup lang="ts">
-import { Select } from '@destyler-ui/vue'
+import { Select } from '@destyler-kit/vue'
 </script>
 
 <template>
@@ -48,7 +48,7 @@ import { Select } from '@destyler-ui/vue'
 
 <FrameworkContent fw="react">
 ```tsx
-import { Select } from '@destyler-ui/react'
+import { Select } from '@destyler-kit/react'
 
 export default function Basic() {
   return (
@@ -81,7 +81,7 @@ export default function Basic() {
 
 <FrameworkContent fw="solid">
 ```tsx
-import { createListCollection, Select } from '@destyler-ui/solid'
+import { createListCollection, Select } from '@destyler-kit/solid'
 
 const collection = createListCollection({ items: ['React', 'Solid', 'Vue'] })
 
@@ -117,7 +117,7 @@ export default function Basic() {
 <FrameworkContent fw="svelte">
 ```svelte
 <script lang="ts">
-  import { Select, createListCollection } from '@destyler-ui/svelte'
+  import { Select, createListCollection } from '@destyler-kit/svelte'
 
   const collection = createListCollection({
     items: [

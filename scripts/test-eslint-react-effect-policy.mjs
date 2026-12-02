@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import solid from '@destyler-ui/eslint-solid'
+import solid from '@destyler-kit/eslint-solid'
 import react from '@eslint-react/eslint-plugin'
 import { ESLint } from 'eslint'
 

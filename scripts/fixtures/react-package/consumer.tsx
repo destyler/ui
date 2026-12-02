@@ -1,4 +1,4 @@
-import { Checkbox, Collapsible, createListCollection, Toggle, useToggleContext } from '@destyler-ui/react'
+import { Checkbox, Collapsible, createListCollection, Toggle, useToggleContext } from '@destyler-kit/react'
 import { createRef } from 'react'
 
 const buttonRef = createRef<HTMLButtonElement>()

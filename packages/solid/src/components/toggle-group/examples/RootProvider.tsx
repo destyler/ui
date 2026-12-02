@@ -1,4 +1,4 @@
-import { ToggleGroup, useToggleGroup } from '@destyler-ui/solid/toggle-group'
+import { ToggleGroup, useToggleGroup } from '@destyler-kit/solid/toggle-group'
 
 export function RootProvider() {
   const toggleGroup = useToggleGroup()

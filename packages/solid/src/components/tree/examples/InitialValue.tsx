@@ -1,4 +1,4 @@
-import { createTreeCollection, Tree } from '@destyler-ui/solid/tree'
+import { createTreeCollection, Tree } from '@destyler-kit/solid/tree'
 import { For } from 'solid-js'
 import { TreeNode } from './TreeNode'
 

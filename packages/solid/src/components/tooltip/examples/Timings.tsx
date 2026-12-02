@@ -1,4 +1,4 @@
-import { Tooltip } from '@destyler-ui/solid/tooltip'
+import { Tooltip } from '@destyler-kit/solid/tooltip'
 import { Portal } from 'solid-js/web'
 
 export function Timings() {

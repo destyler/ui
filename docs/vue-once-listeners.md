@@ -10,7 +10,7 @@ listener) can cancel the first action without disabling later actions.
 
 ```vue
 <script setup lang="ts">
-import { Steps } from '@destyler-ui/vue'
+import { Steps } from '@destyler-kit/vue'
 
 function onFirstClick() {
   console.log('The first click is canceled')
@@ -41,7 +41,7 @@ your component binds those attrs to its **actual native element**.
 ```vue
 <script setup lang="ts">
 import { useAttrs } from 'vue'
-import { useForwardExpose, useNativeEventProps } from '@destyler-ui/vue'
+import { useForwardExpose, useNativeEventProps } from '@destyler-kit/vue'
 
 defineOptions({ inheritAttrs: false })
 
@@ -63,7 +63,7 @@ Use it as the child of a control:
 
 ```vue
 <script setup lang="ts">
-import { Steps } from '@destyler-ui/vue'
+import { Steps } from '@destyler-kit/vue'
 import ForwardedButton from './ForwardedButton.vue'
 
 function onFirstClick() {
@@ -92,7 +92,7 @@ Preserve the original callback references with Vue's `mergeProps`, then pass the
 complete set to the helper:
 
 ```ts
-import { useNativeEventProps } from '@destyler-ui/vue'
+import { useNativeEventProps } from '@destyler-kit/vue'
 import { mergeProps, useAttrs } from 'vue'
 
 const attrs = useAttrs()

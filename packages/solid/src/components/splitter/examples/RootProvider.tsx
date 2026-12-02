@@ -1,4 +1,4 @@
-import { Splitter, useSplitter } from '@destyler-ui/solid/splitter'
+import { Splitter, useSplitter } from '@destyler-kit/solid/splitter'
 
 export function RootProvider() {
   const splitter = useSplitter({ defaultSize: [{ id: 'a', size: 50 }, { id: 'b', size: 50 }] })

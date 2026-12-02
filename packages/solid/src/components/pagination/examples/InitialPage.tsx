@@ -1,4 +1,4 @@
-import { Pagination } from '@destyler-ui/solid/pagination'
+import { Pagination } from '@destyler-kit/solid/pagination'
 import { For } from 'solid-js'
 
 export function InitialPage() {

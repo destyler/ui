@@ -1,4 +1,4 @@
-import { Calendar } from '@destyler-ui/solid/calendar'
+import { Calendar } from '@destyler-kit/solid/calendar'
 import { Index } from 'solid-js'
 
 export function Standalone() {

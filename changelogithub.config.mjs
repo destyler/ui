@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 
 const { version } = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8'))
-const notes = 'https://github.com/destyler/ui/blob/v0.0.3/docs/releases/0.0.3.md'
+const notes = 'https://github.com/destyler/kit/blob/v0.0.3/docs/releases/0.0.3.md'
 
 // changelogithub renders this section only for conventional breaking commits.
 // Preserve `!` in the 0.0.3 squash subject; do not carry these notices forward.
@@ -26,10 +26,10 @@ export default version === '0.0.3'
           fix: { title: [
             'Bug Fixes',
             '',
-            'Read the [UI 0.0.4 release notes](https://github.com/destyler/ui/blob/v0.0.4/docs/releases/0.0.4.md).',
+            'Read the [UI 0.0.4 release notes](https://github.com/destyler/kit/blob/v0.0.4/docs/releases/0.0.4.md).',
             '',
             '- Vue native Steps/Select Once listeners can now cancel the first core action where core checks `event.defaultPrevented`.',
-            '- Custom DOM-forwarding components require explicit `useNativeEventProps` cooperation. [Adapter example and Once lifetime](https://github.com/destyler/ui/blob/v0.0.4/docs/vue-once-listeners.md).',
+            '- Custom DOM-forwarding components require explicit `useNativeEventProps` cooperation. [Adapter example and Once lifetime](https://github.com/destyler/kit/blob/v0.0.4/docs/vue-once-listeners.md).',
             '',
           ].join('\n') },
         },

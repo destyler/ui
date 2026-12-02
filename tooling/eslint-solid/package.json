@@ -1,5 +1,5 @@
 {
-  "name": "@destyler-ui/eslint-solid",
+  "name": "@destyler-kit/eslint-solid",
   "type": "module",
   "version": "0.0.0",
   "private": true,

@@ -1,5 +1,5 @@
-import { Field } from '@destyler-ui/solid/field'
-import { NumberInput } from '@destyler-ui/solid/number-input'
+import { Field } from '@destyler-kit/solid/field'
+import { NumberInput } from '@destyler-kit/solid/number-input'
 
 export function WithField(props: Field.RootProps) {
   return (

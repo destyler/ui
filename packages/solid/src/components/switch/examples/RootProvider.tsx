@@ -1,4 +1,4 @@
-import { Switch, useSwitch } from '@destyler-ui/solid/switch'
+import { Switch, useSwitch } from '@destyler-kit/solid/switch'
 
 export function RootProvider() {
   const switchApi = useSwitch()

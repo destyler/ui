@@ -1,4 +1,4 @@
-import { Combobox, createListCollection } from '@destyler-ui/solid/combobox'
+import { Combobox, createListCollection } from '@destyler-kit/solid/combobox'
 import { createMemo, createSignal, For } from 'solid-js'
 import { Portal } from 'solid-js/web'
 

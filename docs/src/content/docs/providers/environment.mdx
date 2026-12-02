@@ -13,7 +13,7 @@ import FrameworkContent from '../../../components/FrameworkContent.astro'
 
 ```vue
 <script setup lang="ts">
-import { EnvironmentProvider, useEnvironmentContext } from '@destyler-ui/vue'
+import { EnvironmentProvider, useEnvironmentContext } from '@destyler-kit/vue'
 </script>
 ```
 
@@ -22,7 +22,7 @@ import { EnvironmentProvider, useEnvironmentContext } from '@destyler-ui/vue'
 <FrameworkContent fw="react">
 
 ```tsx
-import { EnvironmentProvider, useEnvironmentContext } from '@destyler-ui/react'
+import { EnvironmentProvider, useEnvironmentContext } from '@destyler-kit/react'
 ```
 
 </FrameworkContent>
@@ -30,7 +30,7 @@ import { EnvironmentProvider, useEnvironmentContext } from '@destyler-ui/react'
 <FrameworkContent fw="solid">
 
 ```tsx
-import { EnvironmentProvider, useEnvironmentContext } from '@destyler-ui/solid'
+import { EnvironmentProvider, useEnvironmentContext } from '@destyler-kit/solid'
 ```
 
 </FrameworkContent>
@@ -39,13 +39,13 @@ import { EnvironmentProvider, useEnvironmentContext } from '@destyler-ui/solid'
 
 ```svelte
 <script lang="ts">
-  import { EnvironmentProvider, useEnvironmentContext } from '@destyler-ui/svelte/environment'
+  import { EnvironmentProvider, useEnvironmentContext } from '@destyler-kit/svelte/environment'
 </script>
 ```
 
 </FrameworkContent>
 
-The Svelte exports are also available from `@destyler-ui/svelte`.
+The Svelte exports are also available from `@destyler-kit/svelte`.
 
 ## Basic usage
 
@@ -53,7 +53,7 @@ The Svelte exports are also available from `@destyler-ui/svelte`.
 
 ```vue
 <script setup lang="ts">
-import { EnvironmentProvider } from '@destyler-ui/vue'
+import { EnvironmentProvider } from '@destyler-kit/vue'
 </script>
 
 <template>
@@ -68,7 +68,7 @@ import { EnvironmentProvider } from '@destyler-ui/vue'
 <FrameworkContent fw="react">
 
 ```tsx
-import { EnvironmentProvider } from '@destyler-ui/react'
+import { EnvironmentProvider } from '@destyler-kit/react'
 
 export function Example() {
   return (
@@ -84,7 +84,7 @@ export function Example() {
 <FrameworkContent fw="solid">
 
 ```tsx
-import { EnvironmentProvider } from '@destyler-ui/solid'
+import { EnvironmentProvider } from '@destyler-kit/solid'
 
 export function Example() {
   return (
@@ -101,7 +101,7 @@ export function Example() {
 
 ```svelte
 <script lang="ts">
-  import { EnvironmentProvider } from '@destyler-ui/svelte/environment'
+  import { EnvironmentProvider } from '@destyler-kit/svelte/environment'
 </script>
 
 <EnvironmentProvider>
@@ -132,7 +132,7 @@ Reads `getRootNode()`, `getDocument()`, and `getWindow()` from the nearest provi
 
 ```vue
 <script setup lang="ts">
-import { useEnvironmentContext } from '@destyler-ui/vue'
+import { useEnvironmentContext } from '@destyler-kit/vue'
 
 const environment = useEnvironmentContext()
 </script>
@@ -149,7 +149,7 @@ const environment = useEnvironmentContext()
 <FrameworkContent fw="react">
 
 ```tsx
-import { useEnvironmentContext } from '@destyler-ui/react'
+import { useEnvironmentContext } from '@destyler-kit/react'
 
 export function ScrollToTop() {
   const environment = useEnvironmentContext()
@@ -162,7 +162,7 @@ export function ScrollToTop() {
 <FrameworkContent fw="solid">
 
 ```tsx
-import { useEnvironmentContext } from '@destyler-ui/solid'
+import { useEnvironmentContext } from '@destyler-kit/solid'
 
 export function ScrollToTop() {
   const environment = useEnvironmentContext()
@@ -176,7 +176,7 @@ export function ScrollToTop() {
 
 ```svelte
 <script lang="ts">
-  import { useEnvironmentContext } from '@destyler-ui/svelte/environment'
+  import { useEnvironmentContext } from '@destyler-kit/svelte/environment'
 
   const environment = useEnvironmentContext()
 </script>

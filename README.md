@@ -1,4 +1,4 @@
-<h1 align=center>destyler/ui</h1>
+<h1 align=center>destyler/kit</h1>
 
 <p align=center>
   <strong>
@@ -7,45 +7,54 @@
 </p>
 
 <p align="center">
-<a href="https://www.npmjs.com/package/@destyler-ui/vue" target="__blank"><img src="https://img.shields.io/npm/v/@destyler-ui/vue?color=a1b858&label=" alt="NPM version"></a>
-<a href="https://www.npmjs.com/package/@destyler-ui/vue" target="__blank"><img alt="NPM Downloads" src="https://img.shields.io/npm/dm/@destyler-ui/vue?color=50a36f&label="></a>
-<a href="https://www.npmjs.com/package/@destyler-ui/svelte" target="__blank"><img src="https://img.shields.io/npm/v/@destyler-ui/svelte?color=ff3e00&label=" alt="Svelte NPM version"></a>
-<a href="https://www.npmjs.com/package/@destyler-ui/svelte" target="__blank"><img alt="Svelte NPM Downloads" src="https://img.shields.io/npm/dm/@destyler-ui/svelte?color=ff3e00&label="></a>
-<a href="https://www.npmjs.com/package/@destyler-ui/solid" target="__blank"><img src="https://img.shields.io/npm/v/@destyler-ui/solid?color=2c4f7c&label=" alt="Solid NPM version"></a>
-<a href="https://www.npmjs.com/package/@destyler-ui/solid" target="__blank"><img alt="Solid NPM Downloads" src="https://img.shields.io/npm/dm/@destyler-ui/solid?color=2c4f7c&label="></a>
+<a href="https://www.npmjs.com/package/@destyler-kit/vue" target="__blank"><img src="https://img.shields.io/npm/v/@destyler-kit/vue?color=a1b858&label=" alt="NPM version"></a>
+<a href="https://www.npmjs.com/package/@destyler-kit/vue" target="__blank"><img alt="NPM Downloads" src="https://img.shields.io/npm/dm/@destyler-kit/vue?color=50a36f&label="></a>
+<a href="https://www.npmjs.com/package/@destyler-kit/svelte" target="__blank"><img src="https://img.shields.io/npm/v/@destyler-kit/svelte?color=ff3e00&label=" alt="Svelte NPM version"></a>
+<a href="https://www.npmjs.com/package/@destyler-kit/svelte" target="__blank"><img alt="Svelte NPM Downloads" src="https://img.shields.io/npm/dm/@destyler-kit/svelte?color=ff3e00&label="></a>
+<a href="https://www.npmjs.com/package/@destyler-kit/solid" target="__blank"><img src="https://img.shields.io/npm/v/@destyler-kit/solid?color=2c4f7c&label=" alt="Solid NPM version"></a>
+<a href="https://www.npmjs.com/package/@destyler-kit/solid" target="__blank"><img alt="Solid NPM Downloads" src="https://img.shields.io/npm/dm/@destyler-kit/solid?color=2c4f7c&label="></a>
 </p>
 
 [Getting started](docs/src/content/docs/overview/getting-started.mdx) · [Installation](docs/src/content/docs/overview/installation.mdx) · [Component guides](docs/src/content/docs/components) · [Controllable state](docs/src/content/docs/overview/controllable-state.mdx)
 
-## Choose core or UI
+## Choose core or Kit
 
-- **Destyler UI** (`@destyler-ui/*`, this repository) provides framework components composed from parts such as `Checkbox.Root`, `Checkbox.Control`, and `Checkbox.HiddenInput`. Use it when you want the component wiring handled for you while keeping control of styling and composition.
+- **Destyler Kit** (`@destyler-kit/*`, this repository) provides framework components composed from parts such as `Checkbox.Root`, `Checkbox.Control`, and `Checkbox.HiddenInput`. Use it when you want the component wiring handled for you while keeping control of styling and composition.
 - **Destyler core** ([`destyler/destyler`](https://github.com/destyler/destyler)) provides lower-level state machines such as `@destyler/checkbox` and framework adapters such as `@destyler/react` and `@destyler/vue`. Use it when you want to connect a machine to your own rendering and component API.
 
-The names are different: `@destyler/react` is a core adapter; `@destyler-ui/react` is the compound-component package. UI packages depend on the core packages they use, so you do not need to install individual machines for the UI examples below.
+The names are different: `@destyler/react` is a core adapter; `@destyler-kit/react` is the compound-component package. Kit packages depend on the core packages they use, so you do not need to install individual machines for the Kit examples below.
+
+## Migration from Destyler UI (0.0.7 and earlier)
+
+The unstyled component library has moved from `destyler/ui` to `destyler/kit`.
+The four legacy `@destyler-ui/*` packages at version 0.0.7 remain available and
+unchanged. To migrate, install the matching `@destyler-kit/*` package and update
+imports, including component subpaths. The component APIs and core dependency
+compatibility are unchanged by the namespace migration. Do not mix the old and
+new package instances within a compound component.
 
 ## Pick your framework
 
-Install one UI package in an existing application. These are the **declared peer requirements** in the package manifests in this checkout:
+Install one Kit package in an existing application. These are the **declared peer requirements** in the package manifests in this checkout:
 
-| Framework | UI package and quick start | Declared peers |
+| Framework | Kit package and quick start | Declared peers |
 | --- | --- | --- |
-| React | [`@destyler-ui/react`](packages/react/README.md) | `react` and `react-dom` `>=18.0.0` |
-| Vue | [`@destyler-ui/vue`](packages/vue/README.md) | `vue` `>=3.5.0` |
-| Solid | [`@destyler-ui/solid`](packages/solid/README.md) | `solid-js` `>=1.8.0 <2.0.0` |
-| Svelte | [`@destyler-ui/svelte`](packages/svelte/README.md) | `svelte` `>=5.29.0` |
+| React | [`@destyler-kit/react`](packages/react/README.md) | `react` and `react-dom` `>=18.0.0` |
+| Vue | [`@destyler-kit/vue`](packages/vue/README.md) | `vue` `>=3.5.0` |
+| Solid | [`@destyler-kit/solid`](packages/solid/README.md) | `solid-js` `>=1.8.0 <2.0.0` |
+| Svelte | [`@destyler-kit/svelte`](packages/svelte/README.md) | `svelte` `>=5.29.0` |
 
 ```sh
 # Choose the line for your application; do not install all four.
-pnpm add @destyler-ui/react react react-dom
-pnpm add @destyler-ui/vue vue
-pnpm add @destyler-ui/solid solid-js
-pnpm add @destyler-ui/svelte svelte
+pnpm add @destyler-kit/react react react-dom
+pnpm add @destyler-kit/vue vue
+pnpm add @destyler-kit/solid solid-js
+pnpm add @destyler-kit/svelte svelte
 ```
 
 Use `npm install`, `yarn add`, or `bun add` if that is your project's package manager. Keep existing framework versions consistent with your application's requirements and the package's peers.
 
-React and Vue components are imported from the package root, for example `import { Checkbox } from '@destyler-ui/react'`. Solid and Svelte also expose component subpaths; see their package guides. Core adapter availability does not imply a corresponding UI package for every framework.
+React and Vue components are imported from the package root, for example `import { Checkbox } from '@destyler-kit/react'`. Solid and Svelte also expose component subpaths; see their package guides. Core adapter availability does not imply a corresponding Kit package for every framework.
 
 ### Compatibility and release caveats
 
@@ -65,7 +74,7 @@ For stateful roots, use a supported `default*` prop to seed uncontrolled state, 
 
 Use Node.js `>=22.22.3` and the repository's pinned package manager, `pnpm@10.28.0`.
 
-The same Node.js minimum applies to all four public UI packages, including consumers and SSR. Node 20 is no longer supported by UI; see the [Node.js migration guide](docs/node-support.md) for install behavior and validation scope.
+The same Node.js minimum applies to all four public Kit packages, including consumers and SSR. Node 20 is no longer supported by Kit; see the [Node.js migration guide](docs/node-support.md) for install behavior and validation scope.
 
 ```sh
 pnpm install --frozen-lockfile

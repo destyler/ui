@@ -1,5 +1,5 @@
-import { EnvironmentProvider } from '@destyler-ui/solid/environment'
-import { createListCollection, Select } from '@destyler-ui/solid/select'
+import { EnvironmentProvider } from '@destyler-kit/solid/environment'
+import { createListCollection, Select } from '@destyler-kit/solid/select'
 import { Index } from 'solid-js'
 import { Portal } from 'solid-js/web'
 

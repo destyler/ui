@@ -1,4 +1,4 @@
-import { Steps, useSteps } from '@destyler-ui/solid/steps'
+import { Steps, useSteps } from '@destyler-kit/solid/steps'
 import { For } from 'solid-js'
 
 const items = [

@@ -1,4 +1,4 @@
-import { HoverCard } from '@destyler-ui/solid/hover-card'
+import { HoverCard } from '@destyler-kit/solid/hover-card'
 import { createSignal } from 'solid-js'
 import { Portal } from 'solid-js/web'
 

@@ -11,17 +11,17 @@ import { runPublish, validatePublishScope } from './publish-packages.mjs'
 
 const repositoryRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const publicPairs = [
-  ['packages/react', '@destyler-ui/react'],
-  ['packages/solid', '@destyler-ui/solid'],
-  ['packages/svelte', '@destyler-ui/svelte'],
-  ['packages/vue', '@destyler-ui/vue'],
+  ['packages/react', '@destyler-kit/react'],
+  ['packages/solid', '@destyler-kit/solid'],
+  ['packages/svelte', '@destyler-kit/svelte'],
+  ['packages/vue', '@destyler-kit/vue'],
 ]
 const privatePairs = [
-  ['.', '@destyler-ui/monorepo'],
-  ['docs', '@destyler-ui/docs'],
-  ['utils', '@destyler-ui/private'],
-  ['tooling/eslint-react-compat', '@destyler-ui/eslint-react-compat'],
-  ['tooling/eslint-solid', '@destyler-ui/eslint-solid'],
+  ['.', '@destyler-kit/monorepo'],
+  ['docs', '@destyler-kit/docs'],
+  ['utils', '@destyler-kit/private'],
+  ['tooling/eslint-react-compat', '@destyler-kit/eslint-react-compat'],
+  ['tooling/eslint-solid', '@destyler-kit/eslint-solid'],
 ]
 const allPairs = [...publicPairs, ...privatePairs]
 const version = '0.0.1-beta.17'
@@ -183,12 +183,12 @@ for (const [path] of publicPairs) {
 for (const [path] of allPairs) {
   test(`reject changed/missing identity at ${path}`, (t) => {
     const root = fixture(t)
-    editManifest(root, path, 'name', '@destyler-ui/unreviewed')
+    editManifest(root, path, 'name', '@destyler-kit/unreviewed')
     rejected(root, { calls: 0, pattern: /unexpected package name/u })
   })
 }
 
-for (const value of [undefined, null, 42, {}, [], '', '*', '@destyler-ui/react...', '@destyler-ui/solid']) {
+for (const value of [undefined, null, 42, {}, [], '', '*', '@destyler-kit/react...', '@destyler-kit/solid']) {
   test(`reject malformed or duplicate package name ${JSON.stringify(value)}`, (t) => {
     const root = fixture(t)
     editManifest(root, 'packages/react', 'name', value)
@@ -244,11 +244,11 @@ const policyMutations = [
   ['missing public list', policy => delete policy.publicPackages],
   ['non-array public list', policy => policy.publicPackages = {}],
   ['empty public list', policy => policy.publicPackages = []],
-  ['extra target', policy => policy.publicPackages.push({ path: 'docs', name: '@destyler-ui/docs' })],
+  ['extra target', policy => policy.publicPackages.push({ path: 'docs', name: '@destyler-kit/docs' })],
   ['missing target', policy => policy.publicPackages.pop()],
   ['duplicate target', policy => policy.publicPackages[1] = policy.publicPackages[0]],
   ['reordered targets', policy => policy.publicPackages.reverse()],
-  ['wrong name', policy => policy.publicPackages[0].name = '@destyler-ui/*'],
+  ['wrong name', policy => policy.publicPackages[0].name = '@destyler-kit/*'],
   ['missing name', policy => delete policy.publicPackages[0].name],
   ['unknown target field', policy => policy.publicPackages[0].private = false],
   ['null target', policy => policy.publicPackages[0] = null],
@@ -256,10 +256,10 @@ const policyMutations = [
   ['absolute target', policy => policy.publicPackages[0].path = '/tmp/outside'],
   ['backslash target', policy => policy.publicPackages[0].path = 'packages\\react'],
   ['root target', policy => policy.publicPackages[0].path = '.'],
-  ['filter expression', policy => policy.publicPackages[0].name = '@destyler-ui/react...'],
+  ['filter expression', policy => policy.publicPackages[0].name = '@destyler-kit/react...'],
   ['missing private list', policy => delete policy.privatePackages],
   ['missing private entry', policy => policy.privatePackages.pop()],
-  ['wrong private identity', policy => policy.privatePackages[0].name = '@destyler-ui/other'],
+  ['wrong private identity', policy => policy.privatePackages[0].name = '@destyler-kit/other'],
   ['duplicate private entry', policy => policy.privatePackages[1] = policy.privatePackages[0]],
   ['invalid workspace pattern', policy => policy.workspacePatterns[1] = 'packages/**'],
 ]
@@ -279,7 +279,7 @@ for (const source of ['{', 'null', '[]', 'true', '"text"', '{"schemaVersion":1,"
   })
 }
 
-for (const source of ['{', 'null', '[]', 'true', '{"name":"@destyler-ui/docs","private":false,"private":true}', '{"name":"@destyler-ui/docs","private":false,"priva\\u0074e":true}']) {
+for (const source of ['{', 'null', '[]', 'true', '{"name":"@destyler-kit/docs","private":false,"private":true}', '{"name":"@destyler-kit/docs","private":false,"priva\\u0074e":true}']) {
   test(`reject malformed/duplicate manifest JSON ${source}`, (t) => {
     const root = fixture(t)
     writeFileSync(join(root, 'docs/package.json'), source)
@@ -342,7 +342,7 @@ for (const [path] of allPairs) {
 for (const privateValue of [undefined, true]) {
   test(`reject additional ${privateValue ? 'private' : 'public'} workspace`, (t) => {
     const root = fixture(t)
-    writeJson(root, 'packages/extra/package.json', { name: '@destyler-ui/extra', version, private: privateValue, publishConfig: { access: 'public' } })
+    writeJson(root, 'packages/extra/package.json', { name: '@destyler-kit/extra', version, private: privateValue, publishConfig: { access: 'public' } })
     rejected(root, { calls: 0, pattern: /exactly the nine/u })
   })
 }
@@ -351,7 +351,7 @@ test('non-workspace directories remain allowed; a hidden manifest does not', (t)
   const root = fixture(t)
   mkdirSync(join(root, 'packages/tests'))
   assert.equal(validatePublishScope(root).inventory.length, 9)
-  writeJson(root, 'packages/.hidden/package.json', { name: '@destyler-ui/hidden', private: true })
+  writeJson(root, 'packages/.hidden/package.json', { name: '@destyler-kit/hidden', private: true })
   rejected(root, { calls: 0 })
 })
 
@@ -434,7 +434,7 @@ const selectionMutations = [
   ['duplicate entry', entries => entries[1] = entries[0]],
   ['null entry', entries => entries[0] = null],
   ['missing name', entries => delete entries[0].name],
-  ['unknown name', entries => entries[0].name = '@destyler-ui/other'],
+  ['unknown name', entries => entries[0].name = '@destyler-kit/other'],
   ['missing path', entries => delete entries[0].path],
   ['relative path', entries => entries[0].path = 'packages/react'],
   ['outside path', entries => entries[0].path = '/tmp/outside'],
@@ -486,7 +486,7 @@ test('reject discovery missing private protection for a nonpublic workspace', (t
   rejected(root, {
     intercept: ({ response }) => {
       const entries = JSON.parse(response.stdout)
-      delete entries.find(entry => entry.name === '@destyler-ui/docs').private
+      delete entries.find(entry => entry.name === '@destyler-kit/docs').private
       return { ...response, stdout: JSON.stringify(entries) }
     },
     calls: 1,
@@ -565,7 +565,7 @@ for (const stage of [1, 2]) {
 
 const discoveryMutations = [
   ['private manifest regression', root => editManifest(root, 'docs', 'private', 'true')],
-  ['public identity replacement', root => editManifest(root, 'packages/react', 'name', '@destyler-ui/other')],
+  ['public identity replacement', root => editManifest(root, 'packages/react', 'name', '@destyler-kit/other')],
   ['manifest content change', root => editManifest(root, 'packages/react', 'description', 'changed')],
   ['valid version change', (root) => {
     for (const [path] of [['.'], ...publicPairs])
@@ -575,7 +575,7 @@ const discoveryMutations = [
   ['policy bytes change', root => writeFileSync(join(root, policyPath), `${readFileSync(join(root, policyPath), 'utf8')}\n`)],
   ['workspace patterns change', root => writeFileSync(join(root, 'pnpm-workspace.yaml'), 'packages: []\n')],
   ['workspace bytes change', root => writeFileSync(join(root, 'pnpm-workspace.yaml'), `${readFileSync(join(root, 'pnpm-workspace.yaml'), 'utf8')}# changed\n`)],
-  ['new workspace', root => writeJson(root, 'packages/extra/package.json', { name: '@destyler-ui/extra', private: true })],
+  ['new workspace', root => writeJson(root, 'packages/extra/package.json', { name: '@destyler-kit/extra', private: true })],
   ['alternate manifest', root => writeFileSync(join(root, 'packages/react/package.yaml'), 'name: override\n')],
   ['missing manifest', root => rmSync(join(root, 'packages/react/package.json'))],
   ['symlinked policy', (root) => {
@@ -754,15 +754,15 @@ test('CI and release validate offline before pnpm setup/install, preserving exis
     'pnpm run lint',
     'pnpm run test:ci',
     'pnpm run test:browser-smoke',
-    'pnpm --filter @destyler-ui/react check',
-    'PACKED_BROWSER=1 pnpm --filter @destyler-ui/react check:package',
-    'pnpm --filter @destyler-ui/vue check',
+    'pnpm --filter @destyler-kit/react check',
+    'PACKED_BROWSER=1 pnpm --filter @destyler-kit/react check:package',
+    'pnpm --filter @destyler-kit/vue check',
     'PACKED_BROWSER=1 pnpm exec node scripts/test-vue-package.mjs',
-    'pnpm --filter @destyler-ui/svelte check:ci',
+    'pnpm --filter @destyler-kit/svelte check:ci',
     'PACKED_BROWSER=1 pnpm exec node scripts/test-svelte-package.mjs',
-    'pnpm --filter @destyler-ui/solid check',
+    'pnpm --filter @destyler-kit/solid check',
     'PACKED_BROWSER=1 pnpm exec node scripts/test-solid-package.mjs',
-    ...['react', 'vue', 'svelte', 'solid'].map(framework => `pnpm --filter @destyler-ui/${framework} build-storybook`),
+    ...['react', 'vue', 'svelte', 'solid'].map(framework => `pnpm --filter @destyler-kit/${framework} build-storybook`),
     'pnpm run docs:build',
     'npx changelogithub',
     'npm i -g npm@latest',

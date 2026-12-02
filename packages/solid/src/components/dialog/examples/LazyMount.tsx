@@ -1,4 +1,4 @@
-import { Dialog } from '@destyler-ui/solid/dialog'
+import { Dialog } from '@destyler-kit/solid/dialog'
 
 export function LazyMount() {
   return (

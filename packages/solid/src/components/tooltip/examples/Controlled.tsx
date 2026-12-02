@@ -1,4 +1,4 @@
-import { Tooltip } from '@destyler-ui/solid/tooltip'
+import { Tooltip } from '@destyler-kit/solid/tooltip'
 import { createSignal } from 'solid-js'
 import { Portal } from 'solid-js/web'
 

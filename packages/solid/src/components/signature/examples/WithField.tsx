@@ -1,5 +1,5 @@
-import { Field } from '@destyler-ui/solid/field'
-import { Signature } from '@destyler-ui/solid/signature'
+import { Field } from '@destyler-kit/solid/field'
+import { Signature } from '@destyler-kit/solid/signature'
 import { createSignal } from 'solid-js'
 
 export function WithField(props: Field.RootProps) {

@@ -1,4 +1,4 @@
-import { Avatar } from '@destyler-ui/solid/avatar'
+import { Avatar } from '@destyler-kit/solid/avatar'
 
 export function Context() {
   return (

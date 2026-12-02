@@ -1,6 +1,6 @@
-import { Checkbox } from '@destyler-ui/solid/checkbox'
-import { Field } from '@destyler-ui/solid/field'
-import { Fieldset } from '@destyler-ui/solid/fieldset'
+import { Checkbox } from '@destyler-kit/solid/checkbox'
+import { Field } from '@destyler-kit/solid/field'
+import { Fieldset } from '@destyler-kit/solid/fieldset'
 
 export function WithCheckbox(props: Fieldset.RootProps) {
   return (
