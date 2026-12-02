@@ -1,5 +1,5 @@
-import { ColorPicker, parseColor } from '@destyler-ui/solid/color-picker'
-import { Field } from '@destyler-ui/solid/field'
+import { ColorPicker, parseColor } from '@destyler-kit/solid/color-picker'
+import { Field } from '@destyler-kit/solid/field'
 
 export function WithField(props: Field.RootProps) {
   return (

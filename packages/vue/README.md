@@ -1,18 +1,18 @@
-# @destyler-ui/vue
+# @destyler-kit/vue
 
 Unstyled, compound Vue components built on Destyler core. Compose component parts and supply your own styles; the components wire up state and interaction behavior.
 
-Use this package for components such as `Checkbox.Root`. The separate `@destyler/vue` package is the lower-level core adapter for building your own machine-based components. See [core or UI](https://github.com/destyler/ui#choose-core-or-ui) for the distinction.
+Use this package for components such as `Checkbox.Root`. The separate `@destyler/vue` package is the lower-level core adapter for building your own machine-based components. See [core or Kit](https://github.com/destyler/kit#choose-core-or-kit) for the distinction.
 
 ## Install
 
 In an existing Vue application:
 
 ```sh
-pnpm add @destyler-ui/vue vue
+pnpm add @destyler-kit/vue vue
 ```
 
-Use the equivalent command for your package manager. The [package manifest](https://github.com/destyler/ui/blob/main/packages/vue/package.json) declares `vue` `>=3.5.0`.
+Use the equivalent command for your package manager. The [package manifest](https://github.com/destyler/kit/blob/main/packages/vue/package.json) declares `vue` `>=3.5.0`.
 
 The peer range is a declaration, not evidence that every Vue version or consumer setup has been verified. Examples here describe the checked-in source API. Workspace demos and source type checks do not establish that an installed npm artifact has working runtime entry points and declarations; verify the version you install. Pending compatibility or packaging fixes are not released support.
 
@@ -22,7 +22,7 @@ Import component namespaces from the package root in a Vue single-file component
 
 ```vue
 <script setup lang="ts">
-import { Checkbox } from '@destyler-ui/vue'
+import { Checkbox } from '@destyler-kit/vue'
 </script>
 
 <template>
@@ -57,7 +57,7 @@ Use `v-model:checked` when your application owns the checkbox state. The value t
 
 ```vue
 <script setup lang="ts">
-import { Checkbox } from '@destyler-ui/vue'
+import { Checkbox } from '@destyler-kit/vue'
 import { ref } from 'vue'
 
 const checked = ref<Checkbox.CheckedState>(false)
@@ -97,9 +97,9 @@ See the [0.0.2 release notes](../../docs/releases/0.0.2.md).
 
 ## Guides
 
-- [Installation and package imports](https://github.com/destyler/ui/blob/main/docs/src/content/docs/overview/installation.mdx)
-- [Checkbox examples and API](https://github.com/destyler/ui/blob/main/docs/src/content/docs/components/checkbox.mdx)
-- [Controllable state and component-specific exceptions](https://github.com/destyler/ui/blob/main/docs/src/content/docs/overview/controllable-state.mdx)
+- [Installation and package imports](https://github.com/destyler/kit/blob/main/docs/src/content/docs/overview/installation.mdx)
+- [Checkbox examples and API](https://github.com/destyler/kit/blob/main/docs/src/content/docs/components/checkbox.mdx)
+- [Controllable state and component-specific exceptions](https://github.com/destyler/kit/blob/main/docs/src/content/docs/overview/controllable-state.mdx)
 - [Core adapter/consumer migration notes](https://github.com/destyler/destyler/blob/main/CONTROLLED-API.md#adapter--consumer-migration-hard)
 
 ## Once listeners in custom components (0.0.4)

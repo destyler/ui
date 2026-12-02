@@ -1,4 +1,4 @@
-import { Carousel } from '@destyler-ui/solid/carousel'
+import { Carousel } from '@destyler-kit/solid/carousel'
 import { Index } from 'solid-js'
 
 const images = Array.from({ length: 5 }, (_, i) => `https://picsum.photos/seed/${i + 1}/500/300`)

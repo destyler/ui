@@ -13,7 +13,7 @@ const framework = 'vue'
 const config = { dependency: 'vue', minimum: '3.5.0', current: '3.5.44', tools: {} }
 const temporaryDir = await mkdtemp(path.join(tmpdir(), `destyler-${framework}-packed-`))
 const packageDir = path.join(root, 'packages', framework)
-const packageName = `@destyler-ui/${framework}`
+const packageName = `@destyler-kit/${framework}`
 const npm = process.platform === 'win32' ? 'npm.cmd' : 'npm'
 
 function run(command, args, cwd, env = {}) {

@@ -11,17 +11,17 @@ const policyPath = 'scripts/publish-targets.json'
 const workspacePatterns = ['docs', 'packages/*', 'utils', 'tooling/*']
 // Independent scope anchors: editing the JSON alone cannot widen the release.
 const publicPairs = [
-  ['packages/react', '@destyler-ui/react'],
-  ['packages/solid', '@destyler-ui/solid'],
-  ['packages/svelte', '@destyler-ui/svelte'],
-  ['packages/vue', '@destyler-ui/vue'],
+  ['packages/react', '@destyler-kit/react'],
+  ['packages/solid', '@destyler-kit/solid'],
+  ['packages/svelte', '@destyler-kit/svelte'],
+  ['packages/vue', '@destyler-kit/vue'],
 ]
 const privatePairs = [
-  ['.', '@destyler-ui/monorepo'],
-  ['docs', '@destyler-ui/docs'],
-  ['utils', '@destyler-ui/private'],
-  ['tooling/eslint-react-compat', '@destyler-ui/eslint-react-compat'],
-  ['tooling/eslint-solid', '@destyler-ui/eslint-solid'],
+  ['.', '@destyler-kit/monorepo'],
+  ['docs', '@destyler-kit/docs'],
+  ['utils', '@destyler-kit/private'],
+  ['tooling/eslint-react-compat', '@destyler-kit/eslint-react-compat'],
+  ['tooling/eslint-solid', '@destyler-kit/eslint-solid'],
 ]
 const versionPattern = /^(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)(?:-(?:0|[1-9]\d*|\d*[a-zA-Z-][\da-zA-Z-]*)(?:\.(?:0|[1-9]\d*|\d*[a-zA-Z-][\da-zA-Z-]*))*)?(?:\+[\da-zA-Z-]+(?:\.[\da-zA-Z-]+)*)?$/u
 

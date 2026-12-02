@@ -1,4 +1,4 @@
-import { Clipboard } from '@destyler-ui/solid/clipboard'
+import { Clipboard } from '@destyler-kit/solid/clipboard'
 import { CheckIcon, ClipboardCopyIcon } from 'lucide-solid'
 import { Show } from 'solid-js'
 

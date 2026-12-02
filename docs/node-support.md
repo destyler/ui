@@ -2,7 +2,7 @@
 
 The UI release containing this change requires Node.js **22.22.3 or newer** for
 repository development, builds, tests, package installation, and server-side
-rendering. The root manifest and all four public `@destyler-ui/*` package
+rendering. The root manifest and all four public `@destyler-kit/*` package
 manifests declare `engines.node: ">=22.22.3"`.
 
 Node 20 and Node 22 versions below 22.22.3 are outside the UI support range.

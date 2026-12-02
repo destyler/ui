@@ -1,4 +1,4 @@
-import { Popover } from '@destyler-ui/solid/popover'
+import { Popover } from '@destyler-kit/solid/popover'
 import { ChevronRightIcon } from 'lucide-solid'
 import { Portal } from 'solid-js/web'
 

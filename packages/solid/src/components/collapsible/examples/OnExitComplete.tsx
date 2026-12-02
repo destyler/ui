@@ -1,4 +1,4 @@
-import { Collapsible } from '@destyler-ui/solid/collapsible'
+import { Collapsible } from '@destyler-kit/solid/collapsible'
 
 export function OnExitComplete() {
   return (

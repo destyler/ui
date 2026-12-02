@@ -1,4 +1,4 @@
-import { Toggle } from '@destyler-ui/solid/toggle'
+import { Toggle } from '@destyler-kit/solid/toggle'
 import { BoldIcon } from 'lucide-solid'
 
 export function InitialValue() {

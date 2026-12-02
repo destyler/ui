@@ -1,4 +1,4 @@
-import { Toggle } from '@destyler-ui/solid/toggle'
+import { Toggle } from '@destyler-kit/solid/toggle'
 import { Volume, VolumeOff } from 'lucide-solid'
 
 export function Indicator() {

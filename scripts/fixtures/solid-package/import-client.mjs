@@ -1,4 +1,4 @@
-import { Collapsible, Toggle } from '@destyler-ui/solid'
+import { Collapsible, Toggle } from '@destyler-kit/solid'
 import { createComponent } from 'solid-js'
 import { render } from 'solid-js/web'
 

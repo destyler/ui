@@ -1,4 +1,4 @@
-import { Edit } from '@destyler-ui/solid/edit'
+import { Edit } from '@destyler-kit/solid/edit'
 import { Show } from 'solid-js'
 
 export function CustomControls() {

@@ -1,4 +1,4 @@
-import { Switch } from '@destyler-ui/solid/switch'
+import { Switch } from '@destyler-kit/solid/switch'
 import { createSignal } from 'solid-js'
 
 export function Controlled() {

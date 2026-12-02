@@ -70,7 +70,7 @@ try {
           await expect(blocks).toHaveCount(3)
           for (const block of await blocks.all())
             await checkCode(block, theme)
-          await expect(blocks.first()).toContainText(`pnpm add @destyler-ui/${framework}`)
+          await expect(blocks.first()).toContainText(`pnpm add @destyler-kit/${framework}`)
         }
         else {
           const example = page.locator('.ds-component-preview').first()

@@ -90,19 +90,19 @@ jobs:
 
       - name: Check React package
         if: matrix.node == '22.22.3'
-        run: pnpm --filter @destyler-ui/react check
+        run: pnpm --filter @destyler-kit/react check
 
       - name: Check Vue package
         if: matrix.node == '22.22.3'
-        run: pnpm --filter @destyler-ui/vue check
+        run: pnpm --filter @destyler-kit/vue check
 
       - name: Check Svelte package
         if: matrix.node == '22.22.3'
-        run: pnpm --filter @destyler-ui/svelte check:ci
+        run: pnpm --filter @destyler-kit/svelte check:ci
 
       - name: Check Solid package
         if: matrix.node == '22.22.3'
-        run: pnpm --filter @destyler-ui/solid check
+        run: pnpm --filter @destyler-kit/solid check
 
       - name: Verify exact-core packed Dialog consumers
         if: matrix.node == '22.22.3'
@@ -156,19 +156,19 @@ jobs:
 
       - name: Build Svelte Storybook
         if: matrix.node == '22.22.3'
-        run: pnpm --filter @destyler-ui/svelte build-storybook
+        run: pnpm --filter @destyler-kit/svelte build-storybook
 
       - name: Build Solid Storybook
         if: matrix.node == '22.22.3'
-        run: pnpm --filter @destyler-ui/solid build-storybook
+        run: pnpm --filter @destyler-kit/solid build-storybook
 
       - name: Build React Storybook
         if: matrix.node == '22.22.3'
-        run: pnpm --filter @destyler-ui/react build-storybook
+        run: pnpm --filter @destyler-kit/react build-storybook
 
       - name: Build Vue Storybook
         if: matrix.node == '22.22.3'
-        run: pnpm --filter @destyler-ui/vue build-storybook
+        run: pnpm --filter @destyler-kit/vue build-storybook
 
       - name: Test built docs CTA contrast
         if: matrix.node == '22.22.3'

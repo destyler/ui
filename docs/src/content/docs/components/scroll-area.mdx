@@ -16,7 +16,7 @@ import FrameworkContent from '../../../components/FrameworkContent.astro';
 <FrameworkContent fw="vue">
 ```vue
 <script setup lang="ts">
-import { ScrollArea } from '@destyler-ui/vue'
+import { ScrollArea } from '@destyler-kit/vue'
 </script>
 
 <template>
@@ -35,7 +35,7 @@ import { ScrollArea } from '@destyler-ui/vue'
 
 <FrameworkContent fw="react">
 ```tsx
-import { ScrollArea } from '@destyler-ui/react'
+import { ScrollArea } from '@destyler-kit/react'
 
 export default function Basic() {
   return (
@@ -55,7 +55,7 @@ export default function Basic() {
 
 <FrameworkContent fw="solid">
 ```tsx
-import { ScrollArea } from '@destyler-ui/solid'
+import { ScrollArea } from '@destyler-kit/solid'
 
 export default function Basic() {
   return (
@@ -76,7 +76,7 @@ export default function Basic() {
 <FrameworkContent fw="svelte">
 ```svelte
 <script lang="ts">
-  import { ScrollArea } from '@destyler-ui/svelte'
+  import { ScrollArea } from '@destyler-kit/svelte'
 
   const items = Array.from({ length: 50 }, (_, index) => 'Item ' + (index + 1))
 </script>

@@ -1,4 +1,4 @@
-import { Dialog, useDialog } from '@destyler-ui/solid/dialog'
+import { Dialog, useDialog } from '@destyler-kit/solid/dialog'
 import { Portal } from 'solid-js/web'
 
 export function RootProvider() {

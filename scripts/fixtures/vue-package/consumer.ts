@@ -1,5 +1,5 @@
 import type { InputHTMLAttributes } from 'vue'
-import { Checkbox, Collapsible, Field, Toggle, useToggleContext } from '@destyler-ui/vue'
+import { Checkbox, Collapsible, Field, Toggle, useToggleContext } from '@destyler-kit/vue'
 import { h } from 'vue'
 
 const toggleProps: Toggle.RootProps = { defaultPressed: false }

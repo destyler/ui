@@ -1,4 +1,4 @@
-import { Tabs } from '@destyler-ui/solid/tabs'
+import { Tabs } from '@destyler-kit/solid/tabs'
 import { createSignal } from 'solid-js'
 
 export function Controlled() {

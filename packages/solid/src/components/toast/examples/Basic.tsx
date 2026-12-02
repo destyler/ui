@@ -1,4 +1,4 @@
-import { createToaster, Toast, Toaster } from '@destyler-ui/solid/toast'
+import { createToaster, Toast, Toaster } from '@destyler-kit/solid/toast'
 import { XIcon } from 'lucide-solid'
 
 export function Basic() {

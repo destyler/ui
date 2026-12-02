@@ -1,4 +1,4 @@
-import { OtpInput, useOtpInput } from '@destyler-ui/solid/otp-input'
+import { OtpInput, useOtpInput } from '@destyler-kit/solid/otp-input'
 import { Index } from 'solid-js'
 
 export function RootProvider() {

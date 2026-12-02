@@ -88,7 +88,7 @@ export default defineConfig({
         {
           icon: 'github',
           label: 'GitHub',
-          href: 'https://github.com/destyler/ui',
+          href: 'https://github.com/destyler/kit',
         },
       ],
       sidebar: [

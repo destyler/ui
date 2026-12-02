@@ -1,10 +1,10 @@
 ---
 title: Controllable State
-description: Use uncontrolled default* seeds or controlled live props and Vue v-model with Destyler UI compound components.
+description: Use uncontrolled default* seeds or controlled live props and Vue v-model with Destyler Kit compound components.
 ---
 
 
-> Most Destyler UI roots can be **uncontrolled** (the component owns state after an optional seed) or **controlled** (your app owns state and syncs it back). This page covers the compound UI API (`Dialog.Root`, `Checkbox.Root`, and friends).
+> Most Destyler Kit roots can be **uncontrolled** (the component owns state after an optional seed) or **controlled** (your app owns state and syncs it back). This page covers the compound UI API (`Dialog.Root`, `Checkbox.Root`, and friends).
 
 For the lower-level machine contract (`machine()`, `context`, adapters), see the [primitives Controllable State guide](https://destyler.org/guide/controllable-state).
 
@@ -14,7 +14,7 @@ Prefer `defaultOpen`, `defaultChecked`, `defaultValue`, `defaultPage`, `defaultS
 
 ```vue
 <script setup lang="ts">
-import { Dialog, Checkbox, Tabs } from '@destyler-ui/vue'
+import { Dialog, Checkbox, Tabs } from '@destyler-kit/vue'
 </script>
 
 <template>
@@ -47,7 +47,7 @@ When both `open` and `defaultOpen` are supplied, the live `open` wins, including
 
 ```vue
 <script setup lang="ts">
-import { Dialog, Checkbox, Tabs } from '@destyler-ui/vue'
+import { Dialog, Checkbox, Tabs } from '@destyler-kit/vue'
 import { ref } from 'vue'
 
 const open = ref(false)
@@ -74,7 +74,7 @@ const tab = ref('react')
 
 ```tsx
 import { useState } from 'react'
-import { Dialog, Checkbox, Tabs } from '@destyler-ui/react'
+import { Dialog, Checkbox, Tabs } from '@destyler-kit/react'
 
 export function ControlledExamples() {
   const [open, setOpen] = useState(false)
@@ -110,7 +110,7 @@ Initialize bound state when you need controlled ownership. A binding whose initi
 ## Important: no more `*.controlled` flags
 
 :::caution
-Passing defined `open`, `checked`, `value`, or other live keys into a root is treated as **controlled**. For demos and uncontrolled UIs, omit those keys and use `default*` instead. Explicit `*.controlled` flags are **removed** in Destyler core 0.2.7 (Destyler UI is aligned).
+Passing defined `open`, `checked`, `value`, or other live keys into a root is treated as **controlled**. For demos and uncontrolled UIs, omit those keys and use `default*` instead. Explicit `*.controlled` flags are **removed** in Destyler core 0.2.7 (Destyler Kit is aligned).
 :::
 
 | Intent | Pass on the root |
@@ -124,7 +124,7 @@ Calendar's `defaultView` selects the initial day, month, or year view. Edit's `d
 
 ## Dynamic, QR Code, and Progress
 
-These core machines do **not** expose a presence-controlled `defaultValue` API the same way interactive inputs do. Destyler UI maps `defaultValue` to an initial value once; an explicit live `value`, including an empty value, takes priority. Later live values synchronize into the machine, but withholding callback writeback does not veto internal API updates. For a read-only Progress or QR Code display, drive the value from your own state.
+These core machines do **not** expose a presence-controlled `defaultValue` API the same way interactive inputs do. Destyler Kit maps `defaultValue` to an initial value once; an explicit live `value`, including an empty value, takes priority. Later live values synchronize into the machine, but withholding callback writeback does not veto internal API updates. For a read-only Progress or QR Code display, drive the value from your own state.
 
 Dynamic's `inputValue` follows the same mutable synchronization contract.
 

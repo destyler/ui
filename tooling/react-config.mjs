@@ -1,4 +1,4 @@
-import compat from '@destyler-ui/eslint-react-compat'
+import compat from '@destyler-kit/eslint-react-compat'
 import pluginReact from '@eslint-react/eslint-plugin'
 import hooks from 'eslint-plugin-react-hooks'
 import refresh from 'eslint-plugin-react-refresh'

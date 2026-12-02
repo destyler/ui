@@ -16,7 +16,7 @@ import FrameworkContent from '../../../components/FrameworkContent.astro';
 <FrameworkContent fw="vue">
 ```vue
 <script setup lang="ts">
-import { Menu } from '@destyler-ui/vue'
+import { Menu } from '@destyler-kit/vue'
 </script>
 
 <template>
@@ -49,7 +49,7 @@ import { Menu } from '@destyler-ui/vue'
 
 <FrameworkContent fw="react">
 ```tsx
-import { Menu } from '@destyler-ui/react'
+import { Menu } from '@destyler-kit/react'
 
 export default function Basic() {
   return (
@@ -83,7 +83,7 @@ export default function Basic() {
 
 <FrameworkContent fw="solid">
 ```tsx
-import { Menu } from '@destyler-ui/solid'
+import { Menu } from '@destyler-kit/solid'
 
 export default function Basic() {
   return (
@@ -118,7 +118,7 @@ export default function Basic() {
 <FrameworkContent fw="svelte">
 ```svelte
 <script lang="ts">
-  import { Menu } from '@destyler-ui/svelte'
+  import { Menu } from '@destyler-kit/svelte'
   const items = ['react', 'solid', 'vue', 'svelte']
   let checked = $state(false)
 </script>
@@ -129,7 +129,7 @@ export default function Basic() {
   <Menu.Positioner data-testid="positioner">
     <Menu.Content>
       <Menu.Arrow><Menu.ArrowTip /></Menu.Arrow>
-      <Menu.ItemGroup><Menu.ItemGroupLabel>Destyler UI</Menu.ItemGroupLabel><Menu.Item value="dialog" disabled>Dialog</Menu.Item></Menu.ItemGroup>
+      <Menu.ItemGroup><Menu.ItemGroupLabel>Destyler Kit</Menu.ItemGroupLabel><Menu.Item value="dialog" disabled>Dialog</Menu.Item></Menu.ItemGroup>
       <Menu.Separator />
       <Menu.CheckboxItem bind:checked value="my-checkbox"><Menu.ItemIndicator>✅</Menu.ItemIndicator><Menu.ItemText>Check me</Menu.ItemText></Menu.CheckboxItem>
       <Menu.Separator />

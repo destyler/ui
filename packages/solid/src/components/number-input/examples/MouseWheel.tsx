@@ -1,4 +1,4 @@
-import { NumberInput } from '@destyler-ui/solid/number-input'
+import { NumberInput } from '@destyler-kit/solid/number-input'
 
 export function MouseWheel() {
   return (

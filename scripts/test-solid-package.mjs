@@ -13,7 +13,7 @@ const framework = 'solid'
 const config = { dependency: 'solid-js', minimum: '1.8.0', current: '1.9.17', tools: { 'vite-plugin-solid': '2.11.14' } }
 const temporaryDir = await mkdtemp(path.join(tmpdir(), `destyler-${framework}-packed-`))
 const packageDir = path.join(root, 'packages', framework)
-const packageName = `@destyler-ui/${framework}`
+const packageName = `@destyler-kit/${framework}`
 const npm = process.platform === 'win32' ? 'npm.cmd' : 'npm'
 
 function run(command, args, cwd, env = {}) {

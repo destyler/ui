@@ -1,4 +1,4 @@
-import { Progress, useProgress } from '@destyler-ui/solid/progress'
+import { Progress, useProgress } from '@destyler-kit/solid/progress'
 
 export function RootProvider() {
   const progress = useProgress()

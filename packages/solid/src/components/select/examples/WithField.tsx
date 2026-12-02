@@ -1,5 +1,5 @@
-import { Field } from '@destyler-ui/solid/field'
-import { createListCollection, Select } from '@destyler-ui/solid/select'
+import { Field } from '@destyler-kit/solid/field'
+import { createListCollection, Select } from '@destyler-kit/solid/select'
 import { ChevronDownIcon } from 'lucide-solid'
 import { Index } from 'solid-js'
 

@@ -1,4 +1,4 @@
-import { Clipboard, useClipboard } from '@destyler-ui/solid/clipboard'
+import { Clipboard, useClipboard } from '@destyler-kit/solid/clipboard'
 import { CheckIcon, ClipboardCopyIcon } from 'lucide-solid'
 
 export function RootProvider() {

@@ -23,6 +23,6 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm exec playwright install --with-deps chromium
-      - run: pnpm --filter @destyler-ui/react check:package
+      - run: pnpm --filter @destyler-kit/react check:package
         env:
           PACKED_BROWSER: '1'

@@ -471,10 +471,10 @@ importers:
       '@chromatic-com/storybook':
         specifier: catalog:stories
         version: 5.5.1(patch_hash=bb4128b07827a81dbaed1d2cdd9eb1b452f9dcd2f1c2b8f8f300f4eb5396f56b)(storybook@10.6.2(@types/react@19.3.0)(prettier@3.9.10)(react@19.3.0))
-      '@destyler-ui/eslint-react-compat':
+      '@destyler-kit/eslint-react-compat':
         specifier: workspace:*
         version: link:tooling/eslint-react-compat
-      '@destyler-ui/eslint-solid':
+      '@destyler-kit/eslint-solid':
         specifier: workspace:*
         version: link:tooling/eslint-solid
       '@destyler/anatomy':

@@ -1,4 +1,4 @@
-import { Tooltip, useTooltip } from '@destyler-ui/solid/tooltip'
+import { Tooltip, useTooltip } from '@destyler-kit/solid/tooltip'
 import { Portal } from 'solid-js/web'
 
 export function RootProvider() {

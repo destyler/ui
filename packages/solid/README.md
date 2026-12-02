@@ -1,13 +1,13 @@
-# @destyler-ui/solid
+# @destyler-kit/solid
 
 Unstyled, accessible Solid components for building design systems.
 
 ```bash
-pnpm add @destyler-ui/solid solid-js
+pnpm add @destyler-kit/solid solid-js
 ```
 
 ```tsx
-import { Checkbox } from '@destyler-ui/solid/checkbox'
+import { Checkbox } from '@destyler-kit/solid/checkbox'
 
 export function Example() {
   return (

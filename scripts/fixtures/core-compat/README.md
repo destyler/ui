@@ -1,6 +1,6 @@
 # Exact-core installed consumers
 
-Regression coverage for [UI #151](https://github.com/destyler/ui/issues/151).
+Regression coverage for [UI #151](https://github.com/destyler/kit/issues/151).
 These consumers import installed package artifacts, not workspace aliases.
 
 ## Run

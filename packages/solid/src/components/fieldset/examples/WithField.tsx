@@ -1,5 +1,5 @@
-import { Field } from '@destyler-ui/solid/field'
-import { Fieldset } from '@destyler-ui/solid/fieldset'
+import { Field } from '@destyler-kit/solid/field'
+import { Fieldset } from '@destyler-kit/solid/fieldset'
 
 export function WithField(props: Fieldset.RootProps) {
   return (

@@ -1,20 +1,20 @@
-# Destyler UI for Svelte
+# Destyler Kit for Svelte
 
 Unstyled, accessible Svelte 5 components powered by the `@destyler/*` state machines.
 
 ## Installation
 
 ```bash
-pnpm add @destyler-ui/svelte
+pnpm add @destyler-kit/svelte
 ```
 
-Destyler UI requires Svelte 5.29 or newer.
+Destyler Kit requires Svelte 5.29 or newer.
 
 ## Quick start
 
 ```svelte
 <script lang="ts">
-  import { Checkbox } from '@destyler-ui/svelte'
+  import { Checkbox } from '@destyler-kit/svelte'
 
   let checked = $state(false)
 </script>
@@ -28,7 +28,7 @@ Destyler UI requires Svelte 5.29 or newer.
 </Checkbox.Root>
 ```
 
-The package exposes the same component catalog as `@destyler-ui/react` and `@destyler-ui/vue`, with Svelte bindings such as `bind:checked`, `bind:open`, and `bind:value`.
+The package exposes the same component catalog as `@destyler-kit/react` and `@destyler-kit/vue`, with Svelte bindings such as `bind:checked`, `bind:open`, and `bind:value`.
 
 Components are unstyled. Style their stable `data-scope`, `data-part`, and state attributes, or compose your own element with the `asChild` snippet.
 
@@ -46,13 +46,13 @@ Components are unstyled. Style their stable `data-scope`, `data-part`, and state
 All component families are available from the root package or from a tree-shakable subpath:
 
 ```ts
-import { Checkbox } from '@destyler-ui/svelte'
-import { Checkbox as CheckboxFromSubpath } from '@destyler-ui/svelte/checkbox'
+import { Checkbox } from '@destyler-kit/svelte'
+import { Checkbox as CheckboxFromSubpath } from '@destyler-kit/svelte/checkbox'
 ```
 
 Runtime helpers are exported from the root package and dedicated subpaths, including `ClientOnly`, `EnvironmentProvider`, `FocusTrap`, `Format`, `Frame`, `Highlight`, and `LocaleProvider`.
 
-See the [Destyler UI documentation](https://ui.destyler.org/overview/getting-started/) for component examples, API tables, and provider guides.
+See the [Destyler Kit documentation](https://ui.destyler.org/overview/getting-started/) for component examples, API tables, and provider guides.
 
 ## Tree branch triggers
 

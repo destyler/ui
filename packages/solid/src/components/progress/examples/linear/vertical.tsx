@@ -1,4 +1,4 @@
-import { Progress } from '@destyler-ui/solid/progress'
+import { Progress } from '@destyler-kit/solid/progress'
 
 export function Vertical() {
   return (

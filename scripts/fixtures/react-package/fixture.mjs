@@ -1,4 +1,4 @@
-import { Collapsible, Toggle } from '@destyler-ui/react'
+import { Collapsible, Toggle } from '@destyler-kit/react'
 import { createElement, useEffect } from 'react'
 
 export function Fixture({ onPressedChange, onOpenChange, onHydrated } = {}) {

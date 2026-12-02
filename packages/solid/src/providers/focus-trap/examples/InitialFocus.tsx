@@ -1,4 +1,4 @@
-import { FocusTrap } from '@destyler-ui/solid/focus-trap'
+import { FocusTrap } from '@destyler-kit/solid/focus-trap'
 import { createSignal } from 'solid-js'
 
 export function InitialFocus() {

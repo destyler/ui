@@ -14,7 +14,7 @@ const framework = 'svelte'
 const config = { dependency: 'svelte', minimum: '5.29.0', current: '5.57.2', tools: { '@sveltejs/vite-plugin-svelte': '6.2.4', 'svelte-check': '4.7.6' } }
 const temporaryDir = await mkdtemp(path.join(tmpdir(), `destyler-${framework}-packed-`))
 const packageDir = path.join(root, 'packages', framework)
-const packageName = `@destyler-ui/${framework}`
+const packageName = `@destyler-kit/${framework}`
 const npm = process.platform === 'win32' ? 'npm.cmd' : 'npm'
 
 function run(command, args, cwd, env = {}) {

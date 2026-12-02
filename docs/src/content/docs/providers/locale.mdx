@@ -13,7 +13,7 @@ import FrameworkContent from '../../../components/FrameworkContent.astro'
 
 ```vue
 <script setup lang="ts">
-import { LocaleProvider, useLocaleContext } from '@destyler-ui/vue'
+import { LocaleProvider, useLocaleContext } from '@destyler-kit/vue'
 </script>
 ```
 
@@ -22,7 +22,7 @@ import { LocaleProvider, useLocaleContext } from '@destyler-ui/vue'
 <FrameworkContent fw="react">
 
 ```tsx
-import { LocaleProvider, useLocaleContext } from '@destyler-ui/react'
+import { LocaleProvider, useLocaleContext } from '@destyler-kit/react'
 ```
 
 </FrameworkContent>
@@ -30,7 +30,7 @@ import { LocaleProvider, useLocaleContext } from '@destyler-ui/react'
 <FrameworkContent fw="solid">
 
 ```tsx
-import { LocaleProvider, useLocaleContext } from '@destyler-ui/solid'
+import { LocaleProvider, useLocaleContext } from '@destyler-kit/solid'
 ```
 
 </FrameworkContent>
@@ -39,7 +39,7 @@ import { LocaleProvider, useLocaleContext } from '@destyler-ui/solid'
 
 ```svelte
 <script lang="ts">
-  import { LocaleProvider, useFilter, useLocaleContext } from '@destyler-ui/svelte/locale'
+  import { LocaleProvider, useFilter, useLocaleContext } from '@destyler-kit/svelte/locale'
 </script>
 ```
 
@@ -51,7 +51,7 @@ import { LocaleProvider, useLocaleContext } from '@destyler-ui/solid'
 
 ```vue
 <script setup lang="ts">
-import { Format, LocaleProvider } from '@destyler-ui/vue'
+import { Format, LocaleProvider } from '@destyler-kit/vue'
 </script>
 
 <template>
@@ -66,7 +66,7 @@ import { Format, LocaleProvider } from '@destyler-ui/vue'
 <FrameworkContent fw="react">
 
 ```tsx
-import { Format, LocaleProvider } from '@destyler-ui/react'
+import { Format, LocaleProvider } from '@destyler-kit/react'
 
 export function Example() {
   return (
@@ -82,7 +82,7 @@ export function Example() {
 <FrameworkContent fw="solid">
 
 ```tsx
-import { Format, LocaleProvider } from '@destyler-ui/solid'
+import { Format, LocaleProvider } from '@destyler-kit/solid'
 
 export function Example() {
   return (
@@ -99,8 +99,8 @@ export function Example() {
 
 ```svelte
 <script lang="ts">
-  import { Format } from '@destyler-ui/svelte/format'
-  import { LocaleProvider } from '@destyler-ui/svelte/locale'
+  import { Format } from '@destyler-kit/svelte/format'
+  import { LocaleProvider } from '@destyler-kit/svelte/locale'
 </script>
 
 <LocaleProvider locale="de-DE">
@@ -127,7 +127,7 @@ Returns the current `locale` and calculated `dir`. Vue returns a computed ref, R
 
 ```vue
 <script setup lang="ts">
-import { useLocaleContext } from '@destyler-ui/vue'
+import { useLocaleContext } from '@destyler-kit/vue'
 
 const locale = useLocaleContext()
 </script>
@@ -142,7 +142,7 @@ const locale = useLocaleContext()
 <FrameworkContent fw="react">
 
 ```tsx
-import { useLocaleContext } from '@destyler-ui/react'
+import { useLocaleContext } from '@destyler-kit/react'
 
 export function CurrentLocale() {
   const locale = useLocaleContext()
@@ -155,7 +155,7 @@ export function CurrentLocale() {
 <FrameworkContent fw="solid">
 
 ```tsx
-import { useLocaleContext } from '@destyler-ui/solid'
+import { useLocaleContext } from '@destyler-kit/solid'
 
 export function CurrentLocale() {
   const locale = useLocaleContext()
@@ -169,7 +169,7 @@ export function CurrentLocale() {
 
 ```svelte
 <script lang="ts">
-  import { useLocaleContext } from '@destyler-ui/svelte/locale'
+  import { useLocaleContext } from '@destyler-kit/svelte/locale'
 
   const locale = useLocaleContext()
 </script>

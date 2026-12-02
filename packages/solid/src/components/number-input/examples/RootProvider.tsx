@@ -1,4 +1,4 @@
-import { NumberInput, useNumberInput } from '@destyler-ui/solid/number-input'
+import { NumberInput, useNumberInput } from '@destyler-kit/solid/number-input'
 
 export function RootProvider() {
   const numberInput = useNumberInput()

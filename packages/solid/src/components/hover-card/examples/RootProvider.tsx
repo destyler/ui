@@ -1,4 +1,4 @@
-import { HoverCard, useHoverCard } from '@destyler-ui/solid/hover-card'
+import { HoverCard, useHoverCard } from '@destyler-kit/solid/hover-card'
 import { Portal } from 'solid-js/web'
 
 export function RootProvider() {

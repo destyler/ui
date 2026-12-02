@@ -16,7 +16,7 @@ import FrameworkContent from '../../../components/FrameworkContent.astro';
 <FrameworkContent fw="vue">
 ```vue
 <script setup lang="ts">
-import { Carousel } from '@destyler-ui/vue'
+import { Carousel } from '@destyler-kit/vue'
 </script>
 
 <template>
@@ -38,7 +38,7 @@ import { Carousel } from '@destyler-ui/vue'
 
 <FrameworkContent fw="react">
 ```tsx
-import { Carousel } from '@destyler-ui/react'
+import { Carousel } from '@destyler-kit/react'
 
 export default function Basic() {
   return (
@@ -61,7 +61,7 @@ export default function Basic() {
 
 <FrameworkContent fw="solid">
 ```tsx
-import { Carousel } from '@destyler-ui/solid'
+import { Carousel } from '@destyler-kit/solid'
 import { Index } from 'solid-js'
 
 const images = Array.from(
@@ -99,7 +99,7 @@ export default function Basic() {
 <FrameworkContent fw="svelte">
 ```svelte
 <script lang="ts">
-  import { Carousel } from '@destyler-ui/svelte'
+  import { Carousel } from '@destyler-kit/svelte'
   const images = Array.from({ length: 5 }, (_, index) => `https://picsum.photos/seed/${index + 1}/500/300`)
 </script>
 

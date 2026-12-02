@@ -24,7 +24,7 @@ test('actual changelogithub discovers and renders UI 0.0.4 Once guidance', async
     process.chdir(root)
     const { resolveConfig, parseCommits, generateMarkdown } = await import(pathToFileURL(require.resolve('changelogithub')).href)
     // Exercise automatic repository config discovery, as the release CLI does.
-    const config = await resolveConfig({ cwd: root, from: 'v0.0.3', to: 'v0.0.4', repo: 'destyler/ui', contributors: false })
+    const config = await resolveConfig({ cwd: root, from: 'v0.0.3', to: 'v0.0.4', repo: 'destyler/kit', contributors: false })
     const raw = (message, body = '') => ({ message, body, shortHash: '1234567', author: { name: 'Fixture', email: 'fixture@example.invalid' } })
     const commits = parseCommits([
       raw('fix(vue): preserve native Once cancellation (#171)'),
@@ -32,7 +32,7 @@ test('actual changelogithub discovers and renders UI 0.0.4 Once guidance', async
       raw('perf: example optimization'),
     ], config)
     const output = generateMarkdown(commits, config)
-    const notes = 'https://github.com/destyler/ui/blob/v0.0.4/docs/releases/0.0.4.md'
+    const notes = 'https://github.com/destyler/kit/blob/v0.0.4/docs/releases/0.0.4.md'
     for (const fragment of [
       `(${notes})`,
       'useNativeEventProps',
@@ -41,7 +41,7 @@ test('actual changelogithub discovers and renders UI 0.0.4 Once guidance', async
       'Features',
       'Performance',
       'Preserve native Once cancellation',
-      'https://github.com/destyler/ui/issues/171',
+      'https://github.com/destyler/kit/issues/171',
       '/compare/v0.0.3...v0.0.4',
     ]) assert.ok(output.includes(fragment), `Missing rendered release content: ${fragment}`)
     assert.ok(!output.includes('Retained Vue limit'))

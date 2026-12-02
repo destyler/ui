@@ -1,4 +1,4 @@
-import type { TourStepDetails } from '@destyler-ui/solid/tour'
+import type { TourStepDetails } from '@destyler-kit/solid/tour'
 
 export const steps: TourStepDetails[] = [
   {

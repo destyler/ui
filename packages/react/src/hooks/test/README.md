@@ -11,7 +11,7 @@ callback behavior changes.
 
 The original full-suite failure was captured on core 0.2.10 at commit
 `359546b448216823535801abe2ad47862975b97b`,
-[Node 24 job](https://github.com/destyler/ui/actions/runs/36855824887/job/110347934665).
+[Node 24 job](https://github.com/destyler/kit/actions/runs/36855824887/job/110347934665).
 The capture passed the strict trace completeness validator with zero dropped
 entries and the same machine instance throughout:
 

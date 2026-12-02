@@ -1,4 +1,4 @@
-import { Progress } from '@destyler-ui/solid/progress'
+import { Progress } from '@destyler-kit/solid/progress'
 import { createSignal } from 'solid-js'
 
 export function Controlled() {

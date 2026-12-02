@@ -410,7 +410,7 @@ for (const file of listFiles(contentDirectory, '.mdx')) {
     check(!/^# /m.test(source), `${relativeFile}: page title is duplicated as a Markdown H1`)
 
   check(
-    !source.includes('@destyler-ui/svelte/portal'),
+    !source.includes('@destyler-kit/svelte/portal'),
     `${relativeFile}: obsolete Svelte portal subpath import is forbidden`,
   )
 

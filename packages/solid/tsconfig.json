@@ -9,40 +9,40 @@
       "~/*": [
         "./src/*"
       ],
-      "@destyler-ui/solid": [
+      "@destyler-kit/solid": [
         "./src/index.ts"
       ],
-      "@destyler-ui/solid/anatomy": [
+      "@destyler-kit/solid/anatomy": [
         "./src/anatomy.ts"
       ],
-      "@destyler-ui/solid/collection": [
+      "@destyler-kit/solid/collection": [
         "./src/utils/collection.ts"
       ],
-      "@destyler-ui/solid/factory": [
+      "@destyler-kit/solid/factory": [
         "./src/factory/index.tsx"
       ],
-      "@destyler-ui/solid/environment": [
+      "@destyler-kit/solid/environment": [
         "./src/providers/environment/index.ts"
       ],
-      "@destyler-ui/solid/client-only": [
+      "@destyler-kit/solid/client-only": [
         "./src/providers/client-only/index.ts"
       ],
-      "@destyler-ui/solid/focus-trap": [
+      "@destyler-kit/solid/focus-trap": [
         "./src/providers/focus-trap/index.ts"
       ],
-      "@destyler-ui/solid/format": [
+      "@destyler-kit/solid/format": [
         "./src/providers/format/index.ts"
       ],
-      "@destyler-ui/solid/frame": [
+      "@destyler-kit/solid/frame": [
         "./src/providers/frame/index.ts"
       ],
-      "@destyler-ui/solid/highlight": [
+      "@destyler-kit/solid/highlight": [
         "./src/providers/highlight/index.ts"
       ],
-      "@destyler-ui/solid/locale": [
+      "@destyler-kit/solid/locale": [
         "./src/providers/locale/index.ts"
       ],
-      "@destyler-ui/solid/*": [
+      "@destyler-kit/solid/*": [
         "./src/components/*/index.ts"
       ]
     },

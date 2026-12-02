@@ -1,4 +1,4 @@
-import { LocaleProvider } from '@destyler-ui/solid/locale'
+import { LocaleProvider } from '@destyler-kit/solid/locale'
 import { Usage } from './Usage'
 
 export function Basic() {

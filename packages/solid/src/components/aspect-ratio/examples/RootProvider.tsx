@@ -1,4 +1,4 @@
-import { AspectRatio, useAspectRatio } from '@destyler-ui/solid/aspect-ratio'
+import { AspectRatio, useAspectRatio } from '@destyler-kit/solid/aspect-ratio'
 
 export function RootProvider() {
   const aspectRatio = useAspectRatio({ ratio: 4 / 3 })

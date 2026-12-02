@@ -40,18 +40,18 @@ jobs:
           pnpm run lint
           pnpm run test:ci
           pnpm run test:browser-smoke
-          pnpm --filter @destyler-ui/react check
-          PACKED_BROWSER=1 pnpm --filter @destyler-ui/react check:package
-          pnpm --filter @destyler-ui/vue check
+          pnpm --filter @destyler-kit/react check
+          PACKED_BROWSER=1 pnpm --filter @destyler-kit/react check:package
+          pnpm --filter @destyler-kit/vue check
           PACKED_BROWSER=1 pnpm exec node scripts/test-vue-package.mjs
-          pnpm --filter @destyler-ui/svelte check:ci
+          pnpm --filter @destyler-kit/svelte check:ci
           PACKED_BROWSER=1 pnpm exec node scripts/test-svelte-package.mjs
-          pnpm --filter @destyler-ui/solid check
+          pnpm --filter @destyler-kit/solid check
           PACKED_BROWSER=1 pnpm exec node scripts/test-solid-package.mjs
-          pnpm --filter @destyler-ui/react build-storybook
-          pnpm --filter @destyler-ui/vue build-storybook
-          pnpm --filter @destyler-ui/svelte build-storybook
-          pnpm --filter @destyler-ui/solid build-storybook
+          pnpm --filter @destyler-kit/react build-storybook
+          pnpm --filter @destyler-kit/vue build-storybook
+          pnpm --filter @destyler-kit/svelte build-storybook
+          pnpm --filter @destyler-kit/solid build-storybook
           pnpm run docs:build
 
       - name: Verify exact-core packed Dialog consumers

@@ -13,7 +13,7 @@ import FrameworkContent from '../../../components/FrameworkContent.astro'
 
 ```vue
 <script setup lang="ts">
-import { Highlight, useHighlight } from '@destyler-ui/vue'
+import { Highlight, useHighlight } from '@destyler-kit/vue'
 </script>
 ```
 
@@ -22,7 +22,7 @@ import { Highlight, useHighlight } from '@destyler-ui/vue'
 <FrameworkContent fw="react">
 
 ```tsx
-import { Highlight, useHighlight } from '@destyler-ui/react'
+import { Highlight, useHighlight } from '@destyler-kit/react'
 ```
 
 </FrameworkContent>
@@ -30,7 +30,7 @@ import { Highlight, useHighlight } from '@destyler-ui/react'
 <FrameworkContent fw="solid">
 
 ```tsx
-import { Highlight, useHighlight } from '@destyler-ui/solid'
+import { Highlight, useHighlight } from '@destyler-kit/solid'
 ```
 
 </FrameworkContent>
@@ -39,7 +39,7 @@ import { Highlight, useHighlight } from '@destyler-ui/solid'
 
 ```svelte
 <script lang="ts">
-  import { Highlight, useHighlight } from '@destyler-ui/svelte/highlight'
+  import { Highlight, useHighlight } from '@destyler-kit/svelte/highlight'
 </script>
 ```
 
@@ -51,7 +51,7 @@ import { Highlight, useHighlight } from '@destyler-ui/solid'
 
 ```vue
 <script setup lang="ts">
-import { Highlight } from '@destyler-ui/vue'
+import { Highlight } from '@destyler-kit/vue'
 </script>
 
 <template>
@@ -64,7 +64,7 @@ import { Highlight } from '@destyler-ui/vue'
 <FrameworkContent fw="react">
 
 ```tsx
-import { Highlight } from '@destyler-ui/react'
+import { Highlight } from '@destyler-kit/react'
 
 export function Example() {
   return <Highlight query="accessible" text="Build accessible components with React." ignoreCase matchAll />
@@ -76,7 +76,7 @@ export function Example() {
 <FrameworkContent fw="solid">
 
 ```tsx
-import { Highlight } from '@destyler-ui/solid'
+import { Highlight } from '@destyler-kit/solid'
 
 export function Example() {
   return <Highlight query="accessible" text="Build accessible components with Solid." ignoreCase matchAll />
@@ -89,7 +89,7 @@ export function Example() {
 
 ```svelte
 <script lang="ts">
-  import { Highlight } from '@destyler-ui/svelte/highlight'
+  import { Highlight } from '@destyler-kit/svelte/highlight'
 </script>
 
 <Highlight
@@ -123,7 +123,7 @@ Normal `mark` attributes are forwarded to each matching element.
 
 ```vue
 <script setup lang="ts">
-import { useHighlight } from '@destyler-ui/vue'
+import { useHighlight } from '@destyler-kit/vue'
 
 const chunks = useHighlight({ text: 'Vue search result', query: 'search' })
 </script>
@@ -140,7 +140,7 @@ const chunks = useHighlight({ text: 'Vue search result', query: 'search' })
 <FrameworkContent fw="react">
 
 ```tsx
-import { useHighlight } from '@destyler-ui/react'
+import { useHighlight } from '@destyler-kit/react'
 
 export function Result() {
   const chunks = useHighlight({ text: 'React search result', query: 'search' })
@@ -153,7 +153,7 @@ export function Result() {
 <FrameworkContent fw="solid">
 
 ```tsx
-import { useHighlight } from '@destyler-ui/solid'
+import { useHighlight } from '@destyler-kit/solid'
 import { For } from 'solid-js'
 
 export function Result() {
@@ -168,7 +168,7 @@ export function Result() {
 
 ```svelte
 <script lang="ts">
-  import { useHighlight } from '@destyler-ui/svelte/highlight'
+  import { useHighlight } from '@destyler-kit/svelte/highlight'
 
   const chunks = useHighlight(() => ({ text: 'Svelte search result', query: 'search' }))
 </script>

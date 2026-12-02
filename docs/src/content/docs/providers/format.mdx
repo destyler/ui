@@ -13,7 +13,7 @@ The `Format` components render locale-aware text with the browser's `Intl` APIs.
 
 ```vue
 <script setup lang="ts">
-import { Format } from '@destyler-ui/vue'
+import { Format } from '@destyler-kit/vue'
 </script>
 ```
 
@@ -22,7 +22,7 @@ import { Format } from '@destyler-ui/vue'
 <FrameworkContent fw="react">
 
 ```tsx
-import { Format } from '@destyler-ui/react'
+import { Format } from '@destyler-kit/react'
 ```
 
 </FrameworkContent>
@@ -30,7 +30,7 @@ import { Format } from '@destyler-ui/react'
 <FrameworkContent fw="solid">
 
 ```tsx
-import { Format } from '@destyler-ui/solid'
+import { Format } from '@destyler-kit/solid'
 ```
 
 </FrameworkContent>
@@ -39,7 +39,7 @@ import { Format } from '@destyler-ui/solid'
 
 ```svelte
 <script lang="ts">
-  import { Format } from '@destyler-ui/svelte/format'
+  import { Format } from '@destyler-kit/svelte/format'
 </script>
 ```
 
@@ -53,7 +53,7 @@ Named exports `FormatByte` and `FormatNumber` are also available.
 
 ```vue
 <script setup lang="ts">
-import { Format } from '@destyler-ui/vue'
+import { Format } from '@destyler-kit/vue'
 </script>
 
 <template>
@@ -67,7 +67,7 @@ import { Format } from '@destyler-ui/vue'
 <FrameworkContent fw="react">
 
 ```tsx
-import { Format } from '@destyler-ui/react'
+import { Format } from '@destyler-kit/react'
 
 export function Example() {
   return (
@@ -84,7 +84,7 @@ export function Example() {
 <FrameworkContent fw="solid">
 
 ```tsx
-import { Format } from '@destyler-ui/solid'
+import { Format } from '@destyler-kit/solid'
 
 export function Example() {
   return (
@@ -102,7 +102,7 @@ export function Example() {
 
 ```svelte
 <script lang="ts">
-  import { Format } from '@destyler-ui/svelte/format'
+  import { Format } from '@destyler-kit/svelte/format'
 </script>
 
 <p>Price: <Format.Number value={1234.5} style="currency" currency="USD" /></p>

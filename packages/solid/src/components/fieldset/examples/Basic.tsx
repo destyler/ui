@@ -1,4 +1,4 @@
-import { Fieldset } from '@destyler-ui/solid/fieldset'
+import { Fieldset } from '@destyler-kit/solid/fieldset'
 
 export function Basic(props: Fieldset.RootProps) {
   return (

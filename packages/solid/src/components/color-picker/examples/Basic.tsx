@@ -1,4 +1,4 @@
-import { ColorPicker, parseColor } from '@destyler-ui/solid/color-picker'
+import { ColorPicker, parseColor } from '@destyler-kit/solid/color-picker'
 
 export function Basic() {
   return (

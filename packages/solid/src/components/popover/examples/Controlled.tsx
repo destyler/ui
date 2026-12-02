@@ -1,4 +1,4 @@
-import { Popover } from '@destyler-ui/solid/popover'
+import { Popover } from '@destyler-kit/solid/popover'
 import { createSignal } from 'solid-js'
 
 export function Controlled() {

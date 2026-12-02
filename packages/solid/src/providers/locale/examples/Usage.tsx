@@ -1,4 +1,4 @@
-import { useLocaleContext } from '@destyler-ui/solid/locale'
+import { useLocaleContext } from '@destyler-kit/solid/locale'
 
 export function Usage() {
   const locale = useLocaleContext()

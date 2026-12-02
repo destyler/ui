@@ -1,4 +1,4 @@
-import { Calendar, parseDate } from '@destyler-ui/solid/calendar'
+import { Calendar, parseDate } from '@destyler-kit/solid/calendar'
 import { createSignal, Index } from 'solid-js'
 import { Portal } from 'solid-js/web'
 

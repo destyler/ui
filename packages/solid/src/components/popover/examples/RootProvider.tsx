@@ -1,4 +1,4 @@
-import { Popover, usePopover } from '@destyler-ui/solid/popover'
+import { Popover, usePopover } from '@destyler-kit/solid/popover'
 import { ChevronRightIcon } from 'lucide-solid'
 
 export function RootProvider() {

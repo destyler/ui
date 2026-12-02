@@ -1,4 +1,4 @@
-import { OtpInput } from '@destyler-ui/solid/otp-input'
+import { OtpInput } from '@destyler-kit/solid/otp-input'
 import { Index } from 'solid-js'
 
 export function WithMask() {

@@ -1,4 +1,4 @@
-import { Calendar, useCalendar } from '@destyler-ui/solid/calendar'
+import { Calendar, useCalendar } from '@destyler-kit/solid/calendar'
 import { Index } from 'solid-js'
 import { Portal } from 'solid-js/web'
 

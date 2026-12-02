@@ -1,4 +1,4 @@
-import { Switch } from '@destyler-ui/solid/switch'
+import { Switch } from '@destyler-kit/solid/switch'
 
 export function RenderProp() {
   return (

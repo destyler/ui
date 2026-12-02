@@ -1,4 +1,4 @@
-import { FileUpload, useFileUpload } from '@destyler-ui/solid/file-upload'
+import { FileUpload, useFileUpload } from '@destyler-kit/solid/file-upload'
 import { For } from 'solid-js'
 
 export function RootProvider() {

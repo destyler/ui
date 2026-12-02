@@ -1,4 +1,4 @@
-import { Slider, useSlider } from '@destyler-ui/solid/slider'
+import { Slider, useSlider } from '@destyler-kit/solid/slider'
 
 export function RootProvider() {
   const slider = useSlider()

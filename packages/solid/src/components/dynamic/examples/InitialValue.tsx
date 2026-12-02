@@ -1,4 +1,4 @@
-import { Dynamic } from '@destyler-ui/solid/dynamic'
+import { Dynamic } from '@destyler-kit/solid/dynamic'
 import { Index } from 'solid-js'
 
 export function InitialValue() {

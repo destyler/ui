@@ -1,6 +1,6 @@
 # UI beta.17 / core 0.2.13 compatibility release checklist
 
-Tracking: [UI #151](https://github.com/destyler/ui/issues/151). Core versioning
+Tracking: [UI #151](https://github.com/destyler/kit/issues/151). Core versioning
 policy remains separately tracked in [core #353](https://github.com/destyler/destyler/issues/353).
 
 ## Current installed-artifact gate
@@ -19,7 +19,7 @@ The baseline is main `979457eb`, with Node 24.19.0, core 0.2.13, React 19.3.0,
 Vue 3.5.44, Solid 1.9.17, and Svelte 5.57.2. No Node support policy is changed:
 all current UI packages still require Node >=22.22.3.
 
-Explicitly installed `@destyler-ui/*@0.0.1-beta.17` results:
+Explicitly installed `@destyler-kit/*@0.0.1-beta.17` results:
 
 - Vue, Solid, Svelte: the omitted-open Dialog trigger does not open the Dialog.
 - React: the public package entry fails Vite resolution before components mount.

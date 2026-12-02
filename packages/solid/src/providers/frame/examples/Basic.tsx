@@ -1,4 +1,4 @@
-import { Frame } from '@destyler-ui/solid/frame'
+import { Frame } from '@destyler-kit/solid/frame'
 
 export function Basic() {
   return (

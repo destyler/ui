@@ -1,4 +1,4 @@
-import { Breadcrumbs, useBreadcrumbs } from '@destyler-ui/solid/breadcrumbs'
+import { Breadcrumbs, useBreadcrumbs } from '@destyler-kit/solid/breadcrumbs'
 import { createSignal, For, Show } from 'solid-js'
 
 export function RootProvider() {

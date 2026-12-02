@@ -1,6 +1,6 @@
 ---
 title: Getting Started
-description: Build your first Destyler UI component with Vue, React, Solid, or Svelte.
+description: Build your first Destyler Kit component with Vue, React, Solid, or Svelte.
 ---
 
 import FrameworkContent from '../../../components/FrameworkContent.astro';
@@ -12,7 +12,7 @@ Install the package for your selected framework, then compose the component part
 <FrameworkContent fw="vue">
 ```vue
 <script setup lang="ts">
-import { Toggle } from '@destyler-ui/vue'
+import { Toggle } from '@destyler-kit/vue'
 </script>
 
 <template>
@@ -26,7 +26,7 @@ import { Toggle } from '@destyler-ui/vue'
 
 <FrameworkContent fw="react">
 ```tsx
-import { Toggle } from '@destyler-ui/react'
+import { Toggle } from '@destyler-kit/react'
 
 export function NotificationToggle() {
   return (
@@ -41,7 +41,7 @@ export function NotificationToggle() {
 
 <FrameworkContent fw="solid">
 ```tsx
-import { Toggle } from '@destyler-ui/solid'
+import { Toggle } from '@destyler-kit/solid'
 
 export function NotificationToggle() {
   return (
@@ -57,7 +57,7 @@ export function NotificationToggle() {
 <FrameworkContent fw="svelte">
 ```svelte
 <script lang="ts">
-  import { Toggle } from '@destyler-ui/svelte'
+  import { Toggle } from '@destyler-kit/svelte'
 </script>
 
 <Toggle.Root class="notification-toggle">
@@ -91,15 +91,15 @@ Destyler components forward normal HTML attributes, including `class` and `style
 ## Choose an import path
 
 <FrameworkContent fw="vue">
-Import Vue components from `@destyler-ui/vue`. The package build remains tree-shakable, so unused exports can be removed by your bundler.
+Import Vue components from `@destyler-kit/vue`. The package build remains tree-shakable, so unused exports can be removed by your bundler.
 </FrameworkContent>
 
 <FrameworkContent fw="react">
-Import React components from `@destyler-ui/react`. The package build remains tree-shakable, so unused exports can be removed by your bundler.
+Import React components from `@destyler-kit/react`. The package build remains tree-shakable, so unused exports can be removed by your bundler.
 </FrameworkContent>
 
 <FrameworkContent fw="solid">
-Import Solid components from `@destyler-ui/solid`. The package build remains tree-shakable, so unused exports can be removed by your bundler.
+Import Solid components from `@destyler-kit/solid`. The package build remains tree-shakable, so unused exports can be removed by your bundler.
 </FrameworkContent>
 
 <FrameworkContent fw="svelte">
@@ -107,7 +107,7 @@ Use the package root for several component families, or a direct entry for one f
 
 ```svelte
 <script lang="ts">
-  import { Toggle } from '@destyler-ui/svelte/toggle'
+  import { Toggle } from '@destyler-kit/svelte/toggle'
 </script>
 ```
 

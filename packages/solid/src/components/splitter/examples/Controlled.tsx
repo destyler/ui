@@ -1,4 +1,4 @@
-import { Splitter } from '@destyler-ui/solid/splitter'
+import { Splitter } from '@destyler-kit/solid/splitter'
 import { createSignal } from 'solid-js'
 
 export function Controlled() {

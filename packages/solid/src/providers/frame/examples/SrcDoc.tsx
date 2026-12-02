@@ -1,4 +1,4 @@
-import { Frame } from '@destyler-ui/solid/frame'
+import { Frame } from '@destyler-kit/solid/frame'
 
 const srcDoc = `<html><head>
 <link href="//use.fontawesome.com/releases/v5.15.1/css/all.css" rel="stylesheet" />

@@ -1,4 +1,4 @@
-import { Edit, useEdit } from '@destyler-ui/solid/edit'
+import { Edit, useEdit } from '@destyler-kit/solid/edit'
 
 export function RootProvider() {
   const edit = useEdit({ placeholder: 'Placeholder' })

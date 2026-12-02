@@ -1,4 +1,4 @@
-import { Separator, useSeparator } from '@destyler-ui/solid/separator'
+import { Separator, useSeparator } from '@destyler-kit/solid/separator'
 
 export function RootProvider() {
   const separator = useSeparator()

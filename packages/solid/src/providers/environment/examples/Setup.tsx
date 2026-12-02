@@ -1,4 +1,4 @@
-import { EnvironmentProvider } from '@destyler-ui/solid/environment'
+import { EnvironmentProvider } from '@destyler-kit/solid/environment'
 
 export function App() {
   return (

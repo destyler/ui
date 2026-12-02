@@ -1,5 +1,5 @@
-import { Field } from '@destyler-ui/solid/field'
-import { FileUpload } from '@destyler-ui/solid/file-upload'
+import { Field } from '@destyler-kit/solid/field'
+import { FileUpload } from '@destyler-kit/solid/file-upload'
 
 export function WithField(props: Field.RootProps) {
   return (

@@ -1,6 +1,6 @@
-import type { Progress, Steps, Timer } from '@destyler-ui/solid'
-import { LocaleProvider } from '@destyler-ui/solid'
-import { Checkbox } from '@destyler-ui/solid/checkbox'
+import type { Progress, Steps, Timer } from '@destyler-kit/solid'
+import { LocaleProvider } from '@destyler-kit/solid'
+import { Checkbox } from '@destyler-kit/solid/checkbox'
 
 export type PublicNamespaceDetails = [
   Progress.ValueChangeDetails,
